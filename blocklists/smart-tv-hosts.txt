@@ -314,6 +314,7 @@
 0.0.0.0 lu-rdx2-lgtvsdp-com.aws-prd.net
 0.0.0.0 lv-ad-lgsmartad-com.aws-prd.net
 0.0.0.0 lv-info-lgsmartad-com.aws-prd.net
+0.0.0.0 lv-rdx2-lgtvsdp-com.aws-prd.net
 0.0.0.0 ly-ad-lgsmartad-com.aws-prd.net
 0.0.0.0 ly-info-lgsmartad-com.aws-prd.net
 0.0.0.0 ly-rdx2-lgtvsdp-com.aws-prd.net

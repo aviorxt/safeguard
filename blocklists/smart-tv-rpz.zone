@@ -1,6 +1,6 @@
 ; AVRXT Safeguard; GPL-3.0; see NOTICE
 $TTL 60
-@ IN SOA localhost. hostmaster.localhost. ( 1795866940 3600 600 86400 60 )
+@ IN SOA localhost. hostmaster.localhost. ( 1795953964 3600 600 86400 60 )
 @ IN NS localhost.
 acr.roku.com CNAME .
 *.acr.roku.com CNAME .
@@ -632,6 +632,8 @@ lv-ad-lgsmartad-com.aws-prd.net CNAME .
 *.lv-ad-lgsmartad-com.aws-prd.net CNAME .
 lv-info-lgsmartad-com.aws-prd.net CNAME .
 *.lv-info-lgsmartad-com.aws-prd.net CNAME .
+lv-rdx2-lgtvsdp-com.aws-prd.net CNAME .
+*.lv-rdx2-lgtvsdp-com.aws-prd.net CNAME .
 ly-ad-lgsmartad-com.aws-prd.net CNAME .
 *.ly-ad-lgsmartad-com.aws-prd.net CNAME .
 ly-info-lgsmartad-com.aws-prd.net CNAME .
