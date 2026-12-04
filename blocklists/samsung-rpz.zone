@@ -1,6 +1,6 @@
 ; AVRXT Safeguard; GPL-3.0; see NOTICE
 $TTL 60
-@ IN SOA localhost. hostmaster.localhost. ( 1796265157 3600 600 86400 60 )
+@ IN SOA localhost. hostmaster.localhost. ( 1796358513 3600 600 86400 60 )
 @ IN NS localhost.
 acr-au-prd.samsungcloud.tv CNAME .
 *.acr-au-prd.samsungcloud.tv CNAME .
