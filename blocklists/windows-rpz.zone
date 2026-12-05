@@ -1,7 +1,9 @@
 ; AVRXT Safeguard; GPL-3.0; see NOTICE
 $TTL 60
-@ IN SOA localhost. hostmaster.localhost. ( 1796358513 3600 600 86400 60 )
+@ IN SOA localhost. hostmaster.localhost. ( 1796472506 3600 600 86400 60 )
 @ IN NS localhost.
+75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net CNAME .
+*.75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net CNAME .
 a-ring-fallback.msedge.net CNAME .
 *.a-ring-fallback.msedge.net CNAME .
 a-ring.msedge.net CNAME .
@@ -50,8 +52,6 @@ adstore.response.gcp.eastus.trafficmanager.net CNAME .
 *.adstore.response.gcp.eastus.trafficmanager.net CNAME .
 adsyndication.msn.com CNAME .
 *.adsyndication.msn.com CNAME .
-adsyndication.msn.com.nsatc.net CNAME .
-*.adsyndication.msn.com.nsatc.net CNAME .
 advertising.jp.msn.com CNAME .
 *.advertising.jp.msn.com CNAME .
 advertising.microsoft.com CNAME .
@@ -204,8 +204,6 @@ c.za.msn.com CNAME .
 *.c.za.msn.com CNAME .
 c1.microsoft.com CNAME .
 *.c1.microsoft.com CNAME .
-c455dbf95c4eb328dc8d756c607727e2.fp.measure.office.com.homeonair.net CNAME .
-*.c455dbf95c4eb328dc8d756c607727e2.fp.measure.office.com.homeonair.net CNAME .
 cac-visio-telemetry.officeapps.live.com CNAME .
 *.cac-visio-telemetry.officeapps.live.com CNAME .
 cache.datamart.windows.com CNAME .
@@ -260,8 +258,6 @@ commerce.bing.com CNAME .
 *.commerce.bing.com CNAME .
 confiant.msn.com CNAME .
 *.confiant.msn.com CNAME .
-config.fp.measure.office.com.homeonair.net CNAME .
-*.config.fp.measure.office.com.homeonair.net CNAME .
 dc.applicationinsights.azure.cn CNAME .
 *.dc.applicationinsights.azure.cn CNAME .
 dc.applicationinsights.azure.us CNAME .
@@ -282,10 +278,6 @@ eaus2watcab01.blob.core.windows.net CNAME .
 *.eaus2watcab01.blob.core.windows.net CNAME .
 eaus2watcab02.blob.core.windows.net CNAME .
 *.eaus2watcab02.blob.core.windows.net CNAME .
-ecs.nel.measure.office.net.edf.fr CNAME .
-*.ecs.nel.measure.office.net.edf.fr CNAME .
-ecs.nel.measure.office.net.grt.edf.fr CNAME .
-*.ecs.nel.measure.office.net.grt.edf.fr CNAME .
 ecs.nel.measure.office.net.homeonair.net CNAME .
 *.ecs.nel.measure.office.net.homeonair.net CNAME .
 esc-visio-telemetry.officeapps.live.com CNAME .
@@ -334,8 +326,6 @@ excel-telemetry.wac.trafficmanager.net CNAME .
 *.excel-telemetry.wac.trafficmanager.net CNAME .
 excelonline.nel.measure.office.net.homeonair.net CNAME .
 *.excelonline.nel.measure.office.net.homeonair.net CNAME .
-exo.nel.measure.office.net.homeonair.net CNAME .
-*.exo.nel.measure.office.net.homeonair.net CNAME .
 feedback.search.microsoft.com CNAME .
 *.feedback.search.microsoft.com CNAME .
 ffc-excel-telemetry.officeapps.live.com CNAME .
@@ -380,6 +370,8 @@ identity.nel.measure.office.net.intern.schreinereistumpf.de CNAME .
 *.identity.nel.measure.office.net.intern.schreinereistumpf.de CNAME .
 ieonline.microsoft.com CNAME .
 *.ieonline.microsoft.com CNAME .
+in-asimov-leafs-events-data.trafficmanager.net CNAME .
+*.in-asimov-leafs-events-data.trafficmanager.net CNAME .
 in.appcenter.ms CNAME .
 *.in.appcenter.ms CNAME .
 in.applicationinsights.azure.cn CNAME .
@@ -410,8 +402,6 @@ js.cdn.applicationinsights.io CNAME .
 *.js.cdn.applicationinsights.io CNAME .
 js.monitor.azure.com CNAME .
 *.js.monitor.azure.com CNAME .
-js.monitor.azure.com.homeonair.net CNAME .
-*.js.monitor.azure.com.homeonair.net CNAME .
 js0.cdn.applicationinsights.io CNAME .
 *.js0.cdn.applicationinsights.io CNAME .
 js0.tst.applicationinsights.io CNAME .
@@ -498,12 +488,16 @@ partnerfraudevents.trafficmanager.net CNAME .
 *.partnerfraudevents.trafficmanager.net CNAME .
 pgtbr1-excel-telemetry-vip.officeapps.live.com CNAME .
 *.pgtbr1-excel-telemetry-vip.officeapps.live.com CNAME .
+pgtbr1-powerpoint-telemetry-vip.officeapps.live.com CNAME .
+*.pgtbr1-powerpoint-telemetry-vip.officeapps.live.com CNAME .
 pgtbr2-excel-telemetry-vip.officeapps.live.com CNAME .
 *.pgtbr2-excel-telemetry-vip.officeapps.live.com CNAME .
 pgtbr2-word-telemetry-vip.officeapps.live.com CNAME .
 *.pgtbr2-word-telemetry-vip.officeapps.live.com CNAME .
 pgtca1-excel-telemetry-vip.officeapps.live.com CNAME .
 *.pgtca1-excel-telemetry-vip.officeapps.live.com CNAME .
+pgtca1-word-telemetry-vip.officeapps.live.com CNAME .
+*.pgtca1-word-telemetry-vip.officeapps.live.com CNAME .
 pgteu1-excel-telemetry-vip.officeapps.live.com CNAME .
 *.pgteu1-excel-telemetry-vip.officeapps.live.com CNAME .
 pgteu1-powerpoint-telemetry-vip.officeapps.live.com CNAME .
@@ -706,6 +700,8 @@ stjjp.msn.com CNAME .
 *.stjjp.msn.com CNAME .
 swiftanalyticsprod.servicebus.windows.net CNAME .
 *.swiftanalyticsprod.servicebus.windows.net CNAME .
+t-ring-fallback-s2.msedge.net CNAME .
+*.t-ring-fallback-s2.msedge.net CNAME .
 t-ring-fallback.msedge.net CNAME .
 *.t-ring-fallback.msedge.net CNAME .
 t-ring-fallbacks1.msedge.net CNAME .
@@ -762,12 +758,6 @@ ukc-onenote-telemetry.officeapps.live.com CNAME .
 *.ukc-onenote-telemetry.officeapps.live.com CNAME .
 ukc-visio-telemetry.officeapps.live.com CNAME .
 *.ukc-visio-telemetry.officeapps.live.com CNAME .
-upload.fp.measure.office.com.homeonair.net CNAME .
-*.upload.fp.measure.office.com.homeonair.net CNAME .
-upload2.fp.measure.office.com.homeonair.net CNAME .
-*.upload2.fp.measure.office.com.homeonair.net CNAME .
-us-mesh-events-data-leafs.trafficmanager.net CNAME .
-*.us-mesh-events-data-leafs.trafficmanager.net CNAME .
 us1-excel-telemetry.officeapps.live.com CNAME .
 *.us1-excel-telemetry.officeapps.live.com CNAME .
 us1-powerpoint-telemetry.officeapps.live.com CNAME .

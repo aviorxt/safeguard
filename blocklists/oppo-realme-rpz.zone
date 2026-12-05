@@ -1,6 +1,6 @@
 ; AVRXT Safeguard; GPL-3.0; see NOTICE
 $TTL 60
-@ IN SOA localhost. hostmaster.localhost. ( 1796358513 3600 600 86400 60 )
+@ IN SOA localhost. hostmaster.localhost. ( 1796472506 3600 600 86400 60 )
 @ IN NS localhost.
 ad-growth-in.heytapmobile.com CNAME .
 *.ad-growth-in.heytapmobile.com CNAME .
@@ -272,6 +272,8 @@ cloudconf-app-lb.heytapmobile.com CNAME .
 *.cloudconf-app-lb.heytapmobile.com CNAME .
 cloudconf-app-lk.heytapmobile.com CNAME .
 *.cloudconf-app-lk.heytapmobile.com CNAME .
+cloudconf-app-lu.heytapmobile.com CNAME .
+*.cloudconf-app-lu.heytapmobile.com CNAME .
 cloudconf-app-ly.heytapmobile.com CNAME .
 *.cloudconf-app-ly.heytapmobile.com CNAME .
 cloudconf-app-ma.heytapmobile.com CNAME .
@@ -458,8 +460,6 @@ dhfs-th.oppomobile.com CNAME .
 *.dhfs-th.oppomobile.com CNAME .
 dhfs-vn.oppomobile.com CNAME .
 *.dhfs-vn.oppomobile.com CNAME .
-dhfsf.oppomobile.com CNAME .
-*.dhfsf.oppomobile.com CNAME .
 dragate-br.dc.oppomobile.com CNAME .
 *.dragate-br.dc.oppomobile.com CNAME .
 dragate-cn.dc.heytapmobi.com CNAME .
