@@ -1,5 +1,5 @@
 # Title: Malicious Hosts Blocklist
-# Updated: 2026-12-05T00:10:22Z
+# Updated: 2026-12-06T00:10:30Z
 # Expires: 12 hours (update frequency)
 # Homepage: https://gitlab.com/malware-filter/urlhaus-filter
 # License: https://gitlab.com/malware-filter/urlhaus-filter#license
@@ -10,7 +10,6 @@
 0.0.0.0 03teste.com
 0.0.0.0 0807.st
 0.0.0.0 0akw8w.com
-0.0.0.0 0rder-ver1f2345.com
 0.0.0.0 10.185.202.64.host.secureserver.net
 0.0.0.0 10xmac.com
 0.0.0.0 123.ywxww.net
@@ -20,8 +19,9 @@
 0.0.0.0 167-148-195-171.sslip.io
 0.0.0.0 1717.1000uc.com
 0.0.0.0 178-83-121-204.cprapid.com
-0.0.0.0 178.248.3.202.ll.sta.mana.pf
+0.0.0.0 179.248.3.202.ll.sta.mana.pf
 0.0.0.0 18tllktok.xyz
+0.0.0.0 195.178.110.200.sslip.io
 0.0.0.0 198-macros.com
 0.0.0.0 198macros.org
 0.0.0.0 1minecraft.net
@@ -32,6 +32,7 @@
 0.0.0.0 2.57.122.176.nip.io
 0.0.0.0 217sosaiem.pages.dev
 0.0.0.0 221.37.167.72.host.secureserver.net
+0.0.0.0 222.164.194.35.bc.googleusercontent.com
 0.0.0.0 22lp1.784bcct.life
 0.0.0.0 22qq-client.com
 0.0.0.0 26usdm.oss-cn-beijing.aliyuncs.com
@@ -125,6 +126,7 @@
 0.0.0.0 aiqana.com
 0.0.0.0 airbit.online
 0.0.0.0 airwayhost.com
+0.0.0.0 aisizhushouaisl.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 aitum-tv.net
 0.0.0.0 aksiyononline.best
 0.0.0.0 akyaisounds.com
@@ -189,6 +191,7 @@
 0.0.0.0 artalivedesign.com
 0.0.0.0 artpdf.scienceontheweb.net
 0.0.0.0 ascomsecurity.com.au
+0.0.0.0 asd123456-1511914515.cos.ap-shanghai.myqcloud.com
 0.0.0.0 asniqdkw.com
 0.0.0.0 astenterprises.com.pk
 0.0.0.0 astraia.co.za
@@ -199,6 +202,7 @@
 0.0.0.0 atomicplanets.cc
 0.0.0.0 attach.66rpg.com
 0.0.0.0 attach.mail.daum.net
+0.0.0.0 audicontadores.com
 0.0.0.0 audtfnaurth.com.es
 0.0.0.0 auntieschaikhana.co.uk
 0.0.0.0 aura.tcplegit.space
@@ -341,6 +345,7 @@
 0.0.0.0 c-f-u.com
 0.0.0.0 c0e5b87c.solaraweb-alj.pages.dev
 0.0.0.0 c1.dstatbots.win
+0.0.0.0 c2.reg3ork.bond
 0.0.0.0 c2.teamzeroday.net
 0.0.0.0 c211-miner-573816966241.s3.amazonaws.com
 0.0.0.0 c23c1b-fa77-48e0-8272-692b579a574c.gorsefield.cc
@@ -376,6 +381,7 @@
 0.0.0.0 cdn-1s.hypstock.info
 0.0.0.0 cdn-2s.hypstock.info
 0.0.0.0 cdn-4f.hypstock.info
+0.0.0.0 cdn-cca1b8e4.autoant.net
 0.0.0.0 cdn.876553.xyz
 0.0.0.0 cdn.file6.goodid.com
 0.0.0.0 cdn.gomlab.com
@@ -403,6 +409,7 @@
 0.0.0.0 chaomoinguoi.duckdns.org
 0.0.0.0 chat-server.maverickpreviews.com
 0.0.0.0 chatgptiamega.ru
+0.0.0.0 cheatscan.club
 0.0.0.0 check.okx3.io
 0.0.0.0 checkfivem.com
 0.0.0.0 checkinidadd.com
@@ -454,6 +461,7 @@
 0.0.0.0 cmir.mx
 0.0.0.0 cmp4.top
 0.0.0.0 cn.devglobal.biz
+0.0.0.0 cn.unionlever.com
 0.0.0.0 cocuktekstil.com
 0.0.0.0 code.gerhodd.com
 0.0.0.0 coinworknew.com
@@ -473,6 +481,7 @@
 0.0.0.0 cosmical2049.com
 0.0.0.0 cosmicsky.cc
 0.0.0.0 cpc188.day
+0.0.0.0 cpofficial.com
 0.0.0.0 cqintzfep6rw6jc9.public.blob.vercel-storage.com
 0.0.0.0 crackedclients.com
 0.0.0.0 crackedclients.online
@@ -493,7 +502,6 @@
 0.0.0.0 csjdasioeqwgpt.com
 0.0.0.0 cu.srijanajha.com.np
 0.0.0.0 cube-60.com
-0.0.0.0 curlservice.com
 0.0.0.0 cutecraft.shop
 0.0.0.0 cutting-edge.in
 0.0.0.0 cuyarts.com.pe
@@ -579,11 +587,11 @@
 0.0.0.0 dl.dzqzd.com
 0.0.0.0 dl.gerhodd.com
 0.0.0.0 dl.natgo.cn
-0.0.0.0 dl1.claudflare-gateway.net
 0.0.0.0 dl72.gerhodd.com
 0.0.0.0 dleoxp.tos-cn-beijing.volces.com
 0.0.0.0 dlied6.bytes.tcdnos.com
 0.0.0.0 dlied6.yz.tcdnos.com
+0.0.0.0 dmoneii.com
 0.0.0.0 dnf.gampangjepe.org
 0.0.0.0 dnswwt.club
 0.0.0.0 do.opinionvip.club
@@ -631,6 +639,7 @@
 0.0.0.0 dosyaupload.com
 0.0.0.0 down.fwqlt.com
 0.0.0.0 down.pcclear.com
+0.0.0.0 down.qqfarmer.com.cn
 0.0.0.0 down.ruanmei.com
 0.0.0.0 down.stellarcedar.live
 0.0.0.0 down10d.zol.com.cn
@@ -655,6 +664,7 @@
 0.0.0.0 download.youlovemybiba.com
 0.0.0.0 download2.huduntech.com
 0.0.0.0 downloader.exeexe.workers.dev
+0.0.0.0 downloads.getmonero.org
 0.0.0.0 downloads.go-xlr.com
 0.0.0.0 downloads.goxlr.studio
 0.0.0.0 downloads.unoplayy.com
@@ -701,6 +711,7 @@
 0.0.0.0 dyhuiying.com
 0.0.0.0 e76d78a-ab4760-db52-652cd4fy-u43jda.tidepull.cc
 0.0.0.0 earthquake-retention-formed-gets.trycloudflare.com
+0.0.0.0 easy-chat-168.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 easybillingsolutions.xyz
 0.0.0.0 easyfiles.cc
 0.0.0.0 eatcullt.com
@@ -789,7 +800,6 @@
 0.0.0.0 featuresfoundation.com
 0.0.0.0 feed-delta.com
 0.0.0.0 feedweave14.com
-0.0.0.0 ferhfw.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 fern46.com
 0.0.0.0 feroxtechnologies.solutions
 0.0.0.0 ffs-downloads.pages.dev
@@ -815,6 +825,7 @@
 0.0.0.0 filezilla.cc
 0.0.0.0 fingerprint-veri.info
 0.0.0.0 finmonologips.top
+0.0.0.0 firmamentclient.com
 0.0.0.0 firmamentskyblock.ru
 0.0.0.0 firo.to
 0.0.0.0 first-security-verden.de
@@ -886,7 +897,6 @@
 0.0.0.0 genovaw.com
 0.0.0.0 geoxsecurity.ro
 0.0.0.0 gestordeconfort.com
-0.0.0.0 gestroom.it
 0.0.0.0 get-auvorax.cyou
 0.0.0.0 get.acitvated.win
 0.0.0.0 get.acivated.win
@@ -917,6 +927,7 @@
 0.0.0.0 getoutofthebackseat.com
 0.0.0.0 getpkg0.tools
 0.0.0.0 getreroll.cc
+0.0.0.0 getsolara.site
 0.0.0.0 gfgxcx.com
 0.0.0.0 gfisoda.biz
 0.0.0.0 ggi.dietondemand.com
@@ -926,6 +937,7 @@
 0.0.0.0 ghostclient.st
 0.0.0.0 giafroge.biz
 0.0.0.0 gibddru.vercel.app
+0.0.0.0 gitapp.click
 0.0.0.0 gitrm.cfd
 0.0.0.0 gitrm.sbs
 0.0.0.0 gitsl.xyz
@@ -965,11 +977,14 @@
 0.0.0.0 gta6pcedition.com
 0.0.0.0 gtm.aryzap.com
 0.0.0.0 guanfangxiazai-oss-cn-singapore-aliyuncs.top
+0.0.0.0 guanwangzhuanyonxiazai-oss-cn-heinglan-aliyuncs.xyz
 0.0.0.0 gyp.hyperseqk.icu
 0.0.0.0 h-hss-za.co
 0.0.0.0 hacks.librehub.click
 0.0.0.0 hadescheats.cc
 0.0.0.0 hagosuro.lc
+0.0.0.0 haiwangapps.com
+0.0.0.0 haiwnagsapp.com
 0.0.0.0 halkiaslaw.screenconnect.com
 0.0.0.0 hanasrmt.ca
 0.0.0.0 handsorneindo.com
@@ -1035,6 +1050,7 @@
 0.0.0.0 hpp.duxlip.icu
 0.0.0.0 hrgewrws.cc
 0.0.0.0 hskstrading.com
+0.0.0.0 htdentshop.com
 0.0.0.0 hub.gerhodd.com
 0.0.0.0 humaneanimalpartner.screenconnect.com
 0.0.0.0 hya.codedevfuture.buzz
@@ -1074,13 +1090,13 @@
 0.0.0.0 infinitevote.com
 0.0.0.0 injurylawsocal.com
 0.0.0.0 intelli-sys.co.zw
+0.0.0.0 intelligradeeducation.vicentecisnerospub.com
 0.0.0.0 internetlouisiana.com
 0.0.0.0 internetmissouri.com
 0.0.0.0 invmove.com
 0.0.0.0 ioknet.kehma.online
 0.0.0.0 ios.qnios.cn
 0.0.0.0 ios88.my
-0.0.0.0 ipfs.filebase.io
 0.0.0.0 iqwblsfvqcopxrijnzwx.supabase.co
 0.0.0.0 ircftp.net
 0.0.0.0 irm.st
@@ -1096,7 +1112,6 @@
 0.0.0.0 jagexlauncher.net
 0.0.0.0 java.omsules.life
 0.0.0.0 javb.omsules.life
-0.0.0.0 jawaratekno.com
 0.0.0.0 jcsncorp.screenconnect.com
 0.0.0.0 jd-forever.com
 0.0.0.0 jdaram.com
@@ -1137,6 +1152,7 @@
 0.0.0.0 khavar.com
 0.0.0.0 khsnec.icu
 0.0.0.0 kimdoo-app.top
+0.0.0.0 kimyen.net
 0.0.0.0 kineticlenz.com
 0.0.0.0 kingheavytransport.hu
 0.0.0.0 kipmwh3pdc.ufs.sh
@@ -1186,6 +1202,7 @@
 0.0.0.0 lafrancefabrics.screenconnect.com
 0.0.0.0 lai-1451610695.cos.ap-guangzhou.myqcloud.com
 0.0.0.0 lai.windows22.help
+0.0.0.0 lai.windowss.help
 0.0.0.0 lake-90.com
 0.0.0.0 landersauto3.screenconnect.com
 0.0.0.0 landonirwin.com
@@ -1225,6 +1242,7 @@
 0.0.0.0 load-reservationerror8247.com
 0.0.0.0 loader2-4.github.io
 0.0.0.0 loayardes.cc
+0.0.0.0 local-update.com
 0.0.0.0 localfiles.live
 0.0.0.0 locservice.short.gy
 0.0.0.0 lomejordesalamanca.es
@@ -1250,6 +1268,7 @@
 0.0.0.0 lvr-system.de
 0.0.0.0 lvz-system.de
 0.0.0.0 m.jkoa.co.kr
+0.0.0.0 m.meta-dm.com
 0.0.0.0 maciejbi.hosting24.pl
 0.0.0.0 macos.vettasy.com
 0.0.0.0 madeiracityschools.screenconnect.com
@@ -1263,7 +1282,6 @@
 0.0.0.0 mailto-carmen-connected-paying.trycloudflare.com
 0.0.0.0 makemewin.club
 0.0.0.0 maltavps.online
-0.0.0.0 malupieng.com.br
 0.0.0.0 manmenduster.online
 0.0.0.0 maple30.com
 0.0.0.0 maplezenith.live
@@ -1352,7 +1370,6 @@
 0.0.0.0 msud148.com
 0.0.0.0 muledo.com
 0.0.0.0 multimedia-penetration-gba-perry.trycloudflare.com
-0.0.0.0 multiplay.at
 0.0.0.0 muniebiz.com
 0.0.0.0 munihuacho.gob.pe
 0.0.0.0 mwpbajfkkrozdtwazwzk.supabase.co
@@ -1360,9 +1377,11 @@
 0.0.0.0 mxh4h.com
 0.0.0.0 myhpsd2.screenconnect.com
 0.0.0.0 mysoliq.lat
+0.0.0.0 mysura.it
 0.0.0.0 myvcart.com
 0.0.0.0 n.uguu.se
 0.0.0.0 n.vs108.com
+0.0.0.0 namaacont.com
 0.0.0.0 namuvpn.com
 0.0.0.0 naomiwellness.screenconnect.com
 0.0.0.0 natashamohan.com
@@ -1435,6 +1454,7 @@
 0.0.0.0 oct.kantales.life
 0.0.0.0 octoberfp.eastus.cloudapp.azure.com
 0.0.0.0 odinclient.com
+0.0.0.0 odinclient.net
 0.0.0.0 odinclient.st
 0.0.0.0 odinmod.org
 0.0.0.0 oedturk.com
@@ -1475,6 +1495,7 @@
 0.0.0.0 orgfeeds.co.zw
 0.0.0.0 origin.nemoclawcloud.com
 0.0.0.0 oringo-client.com
+0.0.0.0 oringoclient.online
 0.0.0.0 oringosmod.com
 0.0.0.0 orion.gerhodd.com
 0.0.0.0 orion83.gerhodd.com
@@ -1514,6 +1535,7 @@
 0.0.0.0 pdfmun.software
 0.0.0.0 pdfonlineinvoi745.icu
 0.0.0.0 pebbleanthem.shop
+0.0.0.0 pentest-pages.six-two.dev
 0.0.0.0 peterson-legislation-civilization-assistance.trycloudflare.com
 0.0.0.0 petshoweraclimacao.com.br
 0.0.0.0 pevrix.com
@@ -1539,6 +1561,7 @@
 0.0.0.0 pk.9winchamp.com
 0.0.0.0 pkgsetup.cc
 0.0.0.0 plain-queen-ff1a.modpages.workers.dev
+0.0.0.0 plain-wnam-prod-public.komododecks.com
 0.0.0.0 play.gerhodd.com
 0.0.0.0 play30.gerhodd.com
 0.0.0.0 playuno.me
@@ -1637,6 +1660,7 @@
 0.0.0.0 pub-9edd485f8a3c4fb1942935530b075a5d.r2.dev
 0.0.0.0 pub-9f713b44098e49fc88246a955a24dd58.r2.dev
 0.0.0.0 pub-a06eb79f0ebe4a6999bcc71a2227d8e3.r2.dev
+0.0.0.0 pub-a121c9aa9e054ea6a31b31d07c673025.r2.dev
 0.0.0.0 pub-a224f807124742f6bd3e49da8fe762a5.r2.dev
 0.0.0.0 pub-a327f9d03def4b07b51dba5303fc3620.r2.dev
 0.0.0.0 pub-ad86ac82a03a47edba1b8c889708a32d.r2.dev
@@ -1678,7 +1702,6 @@
 0.0.0.0 q7k2m9xb.us-theeloncode.com
 0.0.0.0 qadamcash.top
 0.0.0.0 qbd.fillall.life
-0.0.0.0 qdzip-1476850762.cos.ap-singapore.myqcloud.com
 0.0.0.0 qiniuyunxz.yxflzs.com
 0.0.0.0 qofnend.bpbxter.com
 0.0.0.0 qpwot.cfd
@@ -1733,7 +1756,6 @@
 0.0.0.0 release-activation.cc
 0.0.0.0 remote-helpdesk.com
 0.0.0.0 render-96.com
-0.0.0.0 repo.huaweicloud.com
 0.0.0.0 rerollnow.cc
 0.0.0.0 res2.topkitss.icu
 0.0.0.0 reshow35.com
@@ -1791,7 +1813,6 @@
 0.0.0.0 s7g.hypstock.info
 0.0.0.0 sadding.pages.dev
 0.0.0.0 saf-oil.ru
-0.0.0.0 safewatertech.com
 0.0.0.0 sail.autolabsouthgate.com
 0.0.0.0 sail71.com
 0.0.0.0 sail91.com
@@ -1807,6 +1828,7 @@
 0.0.0.0 sanghyun.nfile.net
 0.0.0.0 sanpaul.ae
 0.0.0.0 santaclaracountyproperties.com
+0.0.0.0 saomaibt.com
 0.0.0.0 sasa2.fixiow.icu
 0.0.0.0 sasa3.fixiow.icu
 0.0.0.0 sasa4.fixiow.icu
@@ -1850,6 +1872,7 @@
 0.0.0.0 semencepourlavie.org
 0.0.0.0 seohumanoid.com
 0.0.0.0 sep.dailytechinsight.com
+0.0.0.0 seputartuban.com
 0.0.0.0 seraitsgame.pages.dev
 0.0.0.0 server.miranarts-top.cc
 0.0.0.0 server.toeicswt.co.kr
@@ -1873,6 +1896,7 @@
 0.0.0.0 shelfmodes.com
 0.0.0.0 shenzhenzhuce.com
 0.0.0.0 shift.gerhodd.com
+0.0.0.0 shiny-morning-e2c1.firma2.workers.dev
 0.0.0.0 shipminttracking.net
 0.0.0.0 shqdown.ggzuhao.com
 0.0.0.0 sidebyside26.org
@@ -1898,15 +1922,23 @@
 0.0.0.0 skcrss.icu
 0.0.0.0 skmac811.com
 0.0.0.0 skyblock-addons.com
+0.0.0.0 skyblock-addons.org
 0.0.0.0 skyblock-extras.org
 0.0.0.0 skyblock-qol.com
 0.0.0.0 skyblockaddons.org
+0.0.0.0 skyblocker.me
 0.0.0.0 skyblocker.st
+0.0.0.0 skyblockextras.org
+0.0.0.0 skyblockprofileviewer.com
 0.0.0.0 skyblockrpc.com
+0.0.0.0 skyhanni.dev
+0.0.0.0 skyhanni.me
+0.0.0.0 skyhanni.st
 0.0.0.0 skymoders.top
 0.0.0.0 skymods.download
 0.0.0.0 skymods.top
 0.0.0.0 skynetwork.lat
+0.0.0.0 skyocean.lol
 0.0.0.0 skyocean.org
 0.0.0.0 skyvault.fun
 0.0.0.0 skyvault.help
@@ -1915,7 +1947,6 @@
 0.0.0.0 soft-place.top
 0.0.0.0 soft-queen-7e9a.maggiejonhson23.workers.dev
 0.0.0.0 soft.110route.com
-0.0.0.0 soft.wsyhn.com
 0.0.0.0 softbank126023203236.bbtec.net
 0.0.0.0 softdl.360tpcdn.com
 0.0.0.0 softdl2.360tpcdn.com
@@ -1964,6 +1995,7 @@
 0.0.0.0 stacysublett.com
 0.0.0.0 stanarcservice.com
 0.0.0.0 star.zcnet.net
+0.0.0.0 starcountry.net
 0.0.0.0 start.gerhodd.com
 0.0.0.0 start79.gerhodd.com
 0.0.0.0 startvsgame.com
@@ -1971,10 +2003,10 @@
 0.0.0.0 statementreaderdownload.com
 0.0.0.0 static.3001.net
 0.0.0.0 static.filecr.com
+0.0.0.0 static.ilclock.com
 0.0.0.0 static.startcode.cyou
 0.0.0.0 static.tnkjmec.com
 0.0.0.0 static.topxgun.com
-0.0.0.0 static.youdm.cn
 0.0.0.0 static.zongheng.com
 0.0.0.0 statist.site
 0.0.0.0 stb.hypstok.info
@@ -2106,6 +2138,7 @@
 0.0.0.0 topkitss.icu
 0.0.0.0 torurr.click
 0.0.0.0 totemstudios.xyz
+0.0.0.0 tpp.om-stock.com
 0.0.0.0 trabzonmegareklamllc.shop
 0.0.0.0 trail-99.com
 0.0.0.0 transparenciacanaa.com.br
@@ -2145,6 +2178,7 @@
 0.0.0.0 twenlesx.fixlow.shop
 0.0.0.0 twentytwen.fixlow.shop
 0.0.0.0 twitch.tj
+0.0.0.0 twu-hwt.org
 0.0.0.0 txp.fixlow.shop
 0.0.0.0 txt.fixlow.shop
 0.0.0.0 txxt.fixlow.shop
@@ -2224,6 +2258,7 @@
 0.0.0.0 vexonmods.shop
 0.0.0.0 vfils.shop
 0.0.0.0 vgfgfttfyug76567877655.cfd
+0.0.0.0 viabogados.com
 0.0.0.0 victorregenerativemedicinecenters.com
 0.0.0.0 videdtp-rus.vercel.app
 0.0.0.0 videoavarii17-sbs.pages.dev
@@ -2249,7 +2284,6 @@
 0.0.0.0 wandering-hall-d65e.modpages.workers.dev
 0.0.0.0 watchwithme.io
 0.0.0.0 watt-n8n.duckdns.org
-0.0.0.0 waveplus.mediabyte.be
 0.0.0.0 wda.messag.life
 0.0.0.0 web-managerautomationsetup.es
 0.0.0.0 webpagehelp.online
