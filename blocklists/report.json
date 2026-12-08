@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-07T13:41:44.374154+00:00",
+  "generated_utc": "2026-12-08T14:35:57.089552+00:00",
   "sources": [
     {
       "id": "normal",
@@ -11,8 +11,8 @@
         "ads-trackers"
       ],
       "minimum": 50000,
-      "domains": 158894,
-      "sha256": "f7087422b6aa2243eafa2c761edb18364d03358cfdf36bef961291dd9f56f74b",
+      "domains": 171531,
+      "sha256": "c0df9612008de8da2cb2ac0325a895669bfc36134b0dc35653c8e25ef15848f9",
       "rejected_rules": 0
     },
     {
@@ -25,8 +25,8 @@
         "threats"
       ],
       "minimum": 10000,
-      "domains": 135104,
-      "sha256": "5203a386013d39db0ec7be66c5ce81cab670c3202035612956e05b6eb9549d01",
+      "domains": 129153,
+      "sha256": "88c5f2ecd4d66e3d2937eba32ff56794d25530ca40b944840dab40baecdc0aa8",
       "rejected_rules": 0
     },
     {
@@ -38,8 +38,8 @@
         "adult"
       ],
       "minimum": 1000,
-      "domains": 104106,
-      "sha256": "adef043151c9c7ffd6fd58f2ce1fd36be40623f686e5e9be81f7a476ebd17d1a",
+      "domains": 102729,
+      "sha256": "769b536cd0c91237b25ba2faca323596d0370936d05054daaefd2ab9cb9fa859",
       "rejected_rules": 0
     },
     {
@@ -51,8 +51,8 @@
       ],
       "minimum": 1000,
       "maximum_reduction": 0.6,
-      "domains": 78729,
-      "sha256": "b67b73d2fb91f3d437783a244e74f7d23026de5e3a61024454b057926c7dacd4",
+      "domains": 79881,
+      "sha256": "2c111f8ccd34a6d43c6c2823af318232ee75103ea8ed8437bfebb0559112f371",
       "rejected_rules": 0
     },
     {
@@ -123,8 +123,8 @@
         "oppo-realme"
       ],
       "minimum": 5,
-      "domains": 535,
-      "sha256": "c00223843ed734a8cf7adb3c4937515609fbae3648963b68bca002946fd6951d",
+      "domains": 514,
+      "sha256": "ef72dfeefe7c12f1bb7dc43aebc3bdd5e9e605750d87505776b1abdc46348eb8",
       "rejected_rules": 0
     },
     {
@@ -194,8 +194,8 @@
       "license": "MIT",
       "license_url": "https://raw.githubusercontent.com/curbengh/phishing-filter/main/LICENSE",
       "exclude_invalid_hostnames": true,
-      "domains": 16079,
-      "sha256": "f4f535a9d23303c07bd01fd002c370fd5fb7a71159ba800b19c799303946f818",
+      "domains": 15921,
+      "sha256": "b6d3d94627d2a47ec4bab80c107f4653d35712f940ac086425cf9169847fa761",
       "rejected_rules": 17
     },
     {
@@ -212,34 +212,34 @@
       "license": "MIT",
       "license_url": "https://raw.githubusercontent.com/curbengh/urlhaus-filter/main/LICENSE",
       "exclude_invalid_hostnames": true,
-      "domains": 2427,
-      "sha256": "86f0c87d6e48b9b6c58897556d8b43bf351abc06b9a03e74fbe88a1d0b2becc2",
+      "domains": 2469,
+      "sha256": "742442a698bbb15f9fbcb1e450bb95bb135f1bb145f2f4c90e6c04c29182c2ea",
       "rejected_rules": 0
     }
   ],
   "profiles": {
     "family": {
-      "domains": 382151,
+      "domains": 389192,
       "suppressed_by_allowlist": []
     },
     "standard": {
-      "domains": 278415,
+      "domains": 286828,
       "suppressed_by_allowlist": []
     },
     "ads-trackers": {
-      "domains": 158901,
+      "domains": 171538,
       "suppressed_by_allowlist": []
     },
     "threats": {
-      "domains": 150278,
+      "domains": 144341,
       "suppressed_by_allowlist": []
     },
     "adult": {
-      "domains": 104110,
+      "domains": 102735,
       "suppressed_by_allowlist": []
     },
     "gambling": {
-      "domains": 78729,
+      "domains": 79881,
       "suppressed_by_allowlist": []
     },
     "social": {
@@ -263,7 +263,7 @@
       "suppressed_by_allowlist": []
     },
     "oppo-realme": {
-      "domains": 535,
+      "domains": 514,
       "suppressed_by_allowlist": []
     },
     "amazon": {
@@ -279,11 +279,11 @@
       "suppressed_by_allowlist": []
     },
     "phishing": {
-      "domains": 16079,
+      "domains": 15921,
       "suppressed_by_allowlist": []
     },
     "malware": {
-      "domains": 2427,
+      "domains": 2469,
       "suppressed_by_allowlist": []
     }
   },
@@ -325,107 +325,107 @@
     }
   ],
   "outputs": {
-    "blocklists/family.txt": "08f4637b3d4d19b9d19ad3ad3ee28d0f0be23c68f4db3175b8fa37ada9f9fd6c",
-    "blocklists/family-domains.txt": "1a71016d7ac6ab7dd1c236e2529eab1a3ca5c50210a4e15b0116f3d23da98758",
-    "blocklists/family-hosts.txt": "f6038754ca660bf35648c0ae41504cb42b8b630be7ba07d335c1de470c3018f2",
-    "blocklists/family-dnsmasq.conf": "c8b18b4030bb876ff3cc67cc94a8bf10831279b90037d9844712e651d3fd5195",
-    "blocklists/family-unbound.conf": "8005c255424834c5d20b881248234e6842088170ad041c6e5b17c5c7f78509e9",
-    "blocklists/family-rpz.zone": "3d007646a1d6b3e8492c4f7a09ded8d12577ed80a5db975012d4e9031836199e",
-    "blocklists/standard.txt": "68a24711ce37f25ecde2e6bf1884697f45a06d7708174d2139da4dc0ca008c4f",
-    "blocklists/standard-domains.txt": "4e1468f0007683ed3f2e1a6458377757948430f34086728dedccc8e81c175228",
-    "blocklists/standard-hosts.txt": "e6b9745d02b13f9a196acb03bfc1bc2af0dccbce77712469f6dd1d008f41052d",
-    "blocklists/standard-dnsmasq.conf": "8896c3282b23ec5f7fa68d82830b980247cfa496b1208a55554a66023643dd5c",
-    "blocklists/standard-unbound.conf": "386c9332c0e3e7d4d8b9df9c68f37b1e65849742b0dd28e174189be3112a24b2",
-    "blocklists/standard-rpz.zone": "98e6f92cd228cc66e1b9d5e2ce0ae65d639f8922ba623a53d7fb7097cfc450ae",
-    "blocklists/ads-trackers.txt": "b4de0d5a9ca5ae18337f67f8a5150a657d11b0ea9c13166e9d63cae1d2ed4127",
-    "blocklists/ads-trackers-domains.txt": "6183d5e45c8bff1fc5b01565ea13dbdaddd7041a5a5615759f73aec922dd7b22",
-    "blocklists/ads-trackers-hosts.txt": "074925f6b0f9915680fb2d51dbd5de4d1c70d5c13f49affc91371fbaf14f9834",
-    "blocklists/ads-trackers-dnsmasq.conf": "181d59bcc2a2d6ca7a1198b49b59edda26778a16de25550c6e5a9f8e148cface",
-    "blocklists/ads-trackers-unbound.conf": "415a6eac1e5c656953acd0e1e9d25b922617aca271651092f9e61134e6f9170e",
-    "blocklists/ads-trackers-rpz.zone": "135b6baa79053e4c4e7dd4828f8f36e98660b4b8facd466e79407172b8f5c44d",
-    "blocklists/threats.txt": "1606eb4db17e323bdf1d8e99a2a758f878de6ab6670159b16f8d679db978ea49",
-    "blocklists/threats-domains.txt": "81428761b0d71adcfa2ada7a13231c86a11562691c7fc2ec529e506d567b24bb",
-    "blocklists/threats-hosts.txt": "134af8656d9a85c8540c48c296c952e235f73a8a48b826810d1619f4e675860c",
-    "blocklists/threats-dnsmasq.conf": "b3aa4b468c861c4c7112cace2296b0bfbf66d2b449979357aff922efc1652ccb",
-    "blocklists/threats-unbound.conf": "0803ebaae9d42071648e00a8b9816d00140d8f7840b4768ed881a2a9291f94a8",
-    "blocklists/threats-rpz.zone": "3a8b9a455a5ee8abf48d982e3f4413759f4c2a07b253c41e296fc33b789012fa",
-    "blocklists/adult.txt": "3afd016b27552856191c650d8ddf44e8996a93d36912803e97d6284e4076c295",
-    "blocklists/adult-domains.txt": "470faee3f5e3f17c1ad68af1736b8cbfe480d1df0f8f1b8039ca39c9add73208",
-    "blocklists/adult-hosts.txt": "0e6437e3f94ec40c50cd2904f0a00956e576e1a929f09e9db6a308be89420a00",
-    "blocklists/adult-dnsmasq.conf": "da5d1e386b36ae3941233c4f1dfaa7c7c289de5ca183ec1d22704b7f81a5e73c",
-    "blocklists/adult-unbound.conf": "8ade5ed0901e8c883f85f441d4c403278bc52753353433678354e007d42f11af",
-    "blocklists/adult-rpz.zone": "18baddaec5cf3118c0456a07cdab4446c996f0558331e2f3d0a01d52aaffb32f",
-    "blocklists/gambling.txt": "d8f97a761a07f673c884e506d522074c7c57643e1db4c5bc3c7c31f73f515ea0",
-    "blocklists/gambling-domains.txt": "41a965a4f6ccd79b8cb01cb6ea6a67128644eb4ca6d86d634c1955c97a4d8940",
-    "blocklists/gambling-hosts.txt": "fc1d7ac2dcae09dfe0049ff3d31522500c103540cff18198d7d12374816378ce",
-    "blocklists/gambling-dnsmasq.conf": "6e19c627b3198f3d03767183b8ebabb7c1ac880ea969ef567612a59761fe6317",
-    "blocklists/gambling-unbound.conf": "506282550750f47a140bb842bcf115fea5e361867bcb59d90cf3cbb258aaea01",
-    "blocklists/gambling-rpz.zone": "7cde58e14c938f5746bf3fbde4298df089f65ead1bb050ef67f984d5bf48a63e",
+    "blocklists/family.txt": "f23cd4b838c8ab5a3dd13fcaf36f4822bf10bcc50ee3c8d104423a7e71989fc1",
+    "blocklists/family-domains.txt": "88c2538d175c4dce218afb23d03c9f11e974c7c690486f42ae9fd43e94097e8f",
+    "blocklists/family-hosts.txt": "2c54f7b01ac5884e6db8068c368e5e6614726c49bdedd0a5d6cebea89ad83b24",
+    "blocklists/family-dnsmasq.conf": "5851bb97e0929d011dfd3e8aa42140345317810d315978c757535e6b5f2ad4a6",
+    "blocklists/family-unbound.conf": "630f491752b1d91108d978ea836dc5d89577420550ed14f685eb4412cf8f9b4c",
+    "blocklists/family-rpz.zone": "517c535035bcfff056384b64ea6ee537943c4aff1677aa6cb1845bb004be4bfd",
+    "blocklists/standard.txt": "cfe38bc968b2f8c70a7f04387290231b002602f444e9a90767cc7cab517dffa8",
+    "blocklists/standard-domains.txt": "155178356500423dd61d54418f0a486f3872f47d8e263434b120009a4025d201",
+    "blocklists/standard-hosts.txt": "370d05337b524d7bd80500a8990184a6501112710802e71a7952cc73c47da02e",
+    "blocklists/standard-dnsmasq.conf": "311aae3df2badee88623cf5837b4e1bb5fefb701e1fd8be4d89bfe87a9b787c8",
+    "blocklists/standard-unbound.conf": "ddaead0e34cae7845fbb92776b3cc56fe5f101cff44733881494d8bb76e9fc84",
+    "blocklists/standard-rpz.zone": "8113ac3db0715c81d0f21f1e46c0b608ff2efb5d118cf3d8dab1c8eb2586e4be",
+    "blocklists/ads-trackers.txt": "81021406ef5c75312390cc34806afe38393814c214e8d95cbf82aea65756ed28",
+    "blocklists/ads-trackers-domains.txt": "8c778602d662c2ab7c1a1dafedf61b403dc2f97a00313aedc55f9f826c12def4",
+    "blocklists/ads-trackers-hosts.txt": "3819c68473022205b7471bf5f354f616643d942076f1b83ea118a2a00523e475",
+    "blocklists/ads-trackers-dnsmasq.conf": "8da9daa37ce07aec249fd7a4fc64d18f4cd7b8553f139c11253149f059383449",
+    "blocklists/ads-trackers-unbound.conf": "f8c460221b65dc25dd05c740f02ee5af681cac05855a41f3603858c64066deb0",
+    "blocklists/ads-trackers-rpz.zone": "b6ff5a6395508e8d18d4ce3d328e9c28eb4b521bbe22028bb2f4b83df0a6ecca",
+    "blocklists/threats.txt": "3b75e886931568708f6ca5ea1aaaaf7e2468e4b9b4a416866b695638772c7ed7",
+    "blocklists/threats-domains.txt": "ba6ca616d44bbd7a1ca194293f0abbc2d5bfe513337e56599c61440499422b2a",
+    "blocklists/threats-hosts.txt": "454441d0e825f2256d5a7eef2e7194423dcd5fda9e8dc2c1b0505ae1b734ca9f",
+    "blocklists/threats-dnsmasq.conf": "cd72a0036dc1b19152190ca915e92ab3b46e0ab3a14155d494275ed0de5e499a",
+    "blocklists/threats-unbound.conf": "ae0c3e2d17c0289481172727a4a33ccae0203ad01beb2ab803c7ac9b0a22f764",
+    "blocklists/threats-rpz.zone": "a7d82e05d826c72fb2606731cd3636d2a21bf91c640426811870048f1df57f88",
+    "blocklists/adult.txt": "2e6463b41e130b3b98d405298f261c4ee052b4186ced365340ec94e8a0fe69d9",
+    "blocklists/adult-domains.txt": "695b59ae785ee3031f8de1ce0bf43496071e99dd5e1fb364bcbdb58fe39f80a9",
+    "blocklists/adult-hosts.txt": "c9c6a323e1eb5e71c355693c9446bdf22b44fac2bc765f3b2e0de7057c48cd58",
+    "blocklists/adult-dnsmasq.conf": "aef6e4fdbbfccd282071d7371ca3ec0605ead5f7dc4376ae012bb36f6d46a99d",
+    "blocklists/adult-unbound.conf": "61a352f3e5a3fbbee91aa0d8265802a06a110d1307da9e5a0fc2c092754b6b47",
+    "blocklists/adult-rpz.zone": "6d103ec67b5326ea6799908d9fc61cff161abc9a242bca373b148fb070c5732c",
+    "blocklists/gambling.txt": "dc46005b1f1663f9a67ef1cf7b355047bc62e0f1eee999d6764a0cc946f93f17",
+    "blocklists/gambling-domains.txt": "4dc7f3798c63889e8e7ea56aab8f5440b3834ceedde95487e92730c91f2b7fad",
+    "blocklists/gambling-hosts.txt": "fe001c6627c5a64e5e780e5731a5c49c983849a22e550f91a6c889d772aa0e93",
+    "blocklists/gambling-dnsmasq.conf": "8e752818d5d8ceaff300e65e35a47a3badcfd2c57bbe671ac525905d3b8fd700",
+    "blocklists/gambling-unbound.conf": "9f6381bed8e096e03cb0a97160300f4bc46aa232270e0c20b3b7618744c68597",
+    "blocklists/gambling-rpz.zone": "be1a63e555559827576a23d13897d0c1c9d50f58443b0fff16307ef3bcc020d5",
     "blocklists/social.txt": "349dd5056ed5e0256e3879362adb62e0c7fb112caf9678256d92343636aea3a2",
     "blocklists/social-domains.txt": "b3c58c6666dcbfa9bb0d402f697f9e3135ec9625d41c65f7c9119fe54dc0bd47",
     "blocklists/social-hosts.txt": "979082623cbfabde10a8a68a8034519870e5429a89d4126b1b94a14866045cfb",
     "blocklists/social-dnsmasq.conf": "30b0bd07e04be604f7413fc802f7756af7a718b161e68c785a44b528be373f73",
     "blocklists/social-unbound.conf": "f520ad852d7bc151700078e66dc137ef3d1b01b6d64732441099d9521fb1a664",
-    "blocklists/social-rpz.zone": "c13e9edb093e4e664393999891547a6c50a46d722060ea6c7e5b5ce21a98b3a8",
+    "blocklists/social-rpz.zone": "7a181019461fd2dd3be6da9272cdd200455569178ef10e14acb8172db72bacb6",
     "blocklists/windows.txt": "bdbb1956ffcc7d72cee52852d8e393572fa7df6edd9394b07c1948d69af7c0ae",
     "blocklists/windows-domains.txt": "3c44d1c2b99ad89170bb270cb756ea5f3b8cfa35885320b57c513570e1ac8424",
     "blocklists/windows-hosts.txt": "7778899b1d5615ae29335b03090a80100bfa5a5101804827a66b589ed3ec3cd4",
     "blocklists/windows-dnsmasq.conf": "a9c384ba3c9f6af63cca42486c36668ca62da5aa6d91added11d1910bbde78fc",
     "blocklists/windows-unbound.conf": "3e5d862838ccef571aa4c2328a8271cdba8073302e74233e541b6d7e18a98fc2",
-    "blocklists/windows-rpz.zone": "3f8d211d928e17d33891b18038ae231e26728ec128f2c056d268aaa76fc78bda",
+    "blocklists/windows-rpz.zone": "40f87fb2044c3b1a0937951d1523c0c82a965b4797237744846e1d690770dee8",
     "blocklists/apple.txt": "f69352e45efa78cbb39d076ca45d1f069e0d8e61d837e88cc22527623e7c7125",
     "blocklists/apple-domains.txt": "352a448366ab990f3b64c5d5444b56ce6320730fd48fc77295473ddbfd83c81e",
     "blocklists/apple-hosts.txt": "3bc6c91259c6ac6310ae748ea8e9690f28e5735589ef266009648170ea8c6d44",
     "blocklists/apple-dnsmasq.conf": "ea51fafa2fa75e06f977917471e1f22c0e679d03392820762fde3ff3c5d10ac9",
     "blocklists/apple-unbound.conf": "62c89d153d044186305d2ce035cad6ca3219c4ec455e8e2e7cf386de1b3f7180",
-    "blocklists/apple-rpz.zone": "363949c9eeb33639fa44355960ab9fccc7241ad1dedc9000e74737c5769341f4",
+    "blocklists/apple-rpz.zone": "50c8dce123f260db719c52852aa94a8181ba6370f17faf9b6969888c13ee3f1d",
     "blocklists/samsung.txt": "75d020902d8e0f759df625fbb1987fce02e35086e24852474f4cf5e41e1298bb",
     "blocklists/samsung-domains.txt": "c076b66d953165ef548eba5513136d0fdc6e77867674180cb9938294b211e25c",
     "blocklists/samsung-hosts.txt": "c736fe226f9f3a8767e812293598ac6c121267f64f08753dcb66e4d5c2278f4f",
     "blocklists/samsung-dnsmasq.conf": "a2fed503afb5b30a33a93f14af5da027780da847969c20d38fff080c9fa00ef1",
     "blocklists/samsung-unbound.conf": "80d347b46694d54ef50838174ed4cba05d388818a3d03719c13615567ad3fe9e",
-    "blocklists/samsung-rpz.zone": "1b51538b95f09eb88dfa75d1dcf73b9bea9f2f119c9f4ca42d14c51bd266c1fb",
+    "blocklists/samsung-rpz.zone": "180b7ffaf713dd871226d41122e8e9f3cc6c8c3409df10d2e011e3e69c212e34",
     "blocklists/xiaomi.txt": "b92ccbacec649e62b54a4fa284eeb47f189572e2a5cba0ad6852748d8c2f9c34",
     "blocklists/xiaomi-domains.txt": "326f65c6d8a1332d254804f21de6ebb69ba11a8369ca25dc1353b43dcf5f07d3",
     "blocklists/xiaomi-hosts.txt": "5758fff438bc7fad1b67824c72680a115f9c36819b6aa01ffc3a60c0cb6a2ad5",
     "blocklists/xiaomi-dnsmasq.conf": "7aeb9401f4d915e332f428c4d2e6e87effca0c42dd4c3aa5c4129786efe60f9a",
     "blocklists/xiaomi-unbound.conf": "686df82c2d03f779f5198325a2e33ba57231cc3160abaa0fe8256a96f5d03df3",
-    "blocklists/xiaomi-rpz.zone": "1920b1156825da2236a45cf83bb8070909eac2febd7724376b7eff19046be47d",
-    "blocklists/oppo-realme.txt": "91f45794ffc2d5dc63169bedccb2327c1f4496f0fc91dd6fe0c85233357c79d1",
-    "blocklists/oppo-realme-domains.txt": "9c3e6751a016fdc7c4c382d2aab663f48038f6aa41646383797aea30308e4f3a",
-    "blocklists/oppo-realme-hosts.txt": "12ec9f2cac88625eabfa9224e40c5a32fa3520d4afcfdfa2e8a1c5fa05c9b5de",
-    "blocklists/oppo-realme-dnsmasq.conf": "ca8127e8179cde9f9cc4da81064c980aa2d58e1d83db4b482beba22a53c0e37d",
-    "blocklists/oppo-realme-unbound.conf": "937906091a4a13fd4ac5770a41cb3f8d7dd7fb2b064bc14eecf65a366e70e8f2",
-    "blocklists/oppo-realme-rpz.zone": "b4a5ded855125764c2aeae58b2e962d88880f889d4c688460b3c4531b56835e3",
+    "blocklists/xiaomi-rpz.zone": "8770d71ae3b04576ccffdf135319585397ef552cce37af4d0f456c445013d0a9",
+    "blocklists/oppo-realme.txt": "3690d9995304af08f761db457e93d3fb29e49f70e3ce523a35084f3a488dc34c",
+    "blocklists/oppo-realme-domains.txt": "d21cc73053ebeb46fa93650d2f97494124c194680adc984a9de4586d93d7bc38",
+    "blocklists/oppo-realme-hosts.txt": "026018bf35e5302b6538b73bd55bb8aaa7763c129c962155646d789fa851893e",
+    "blocklists/oppo-realme-dnsmasq.conf": "859cb94794a710801498545e673086e1cb4f9b38147cc7fe5ba18a3245ef6758",
+    "blocklists/oppo-realme-unbound.conf": "a544b37466a46d03d68c01f813669951bb51ea932ce806351af0f21a7841b81e",
+    "blocklists/oppo-realme-rpz.zone": "f8e57b846b0f1d2c1a3873fc0945c2a2861a9b73ec633785892ac43d50ce1f43",
     "blocklists/amazon.txt": "f76b08e596063025e5bb01b953ebdf893ffeb651d9245e9fec8771ba8df02066",
     "blocklists/amazon-domains.txt": "c558f8c54d21769534e171e73a13f8c10a8d60716cac463acef13ce78b3dd60d",
     "blocklists/amazon-hosts.txt": "bde9a3e412b7887f1f63eb83f20cbc11e6d9c2c1ec75e3adafd4a17b3928196b",
     "blocklists/amazon-dnsmasq.conf": "95e7e44c44ef0cc9944e91a99ee720c8d9ff54f33ae74d4c2855f757ff8777d4",
     "blocklists/amazon-unbound.conf": "7f14443472da3bf69e34488f9ab9cf1433bc1e6d983b5b3fab0fff8571b768c3",
-    "blocklists/amazon-rpz.zone": "461292cff066247f66e2cc41aa9101c34dbca48889620797f468e4eae01b125c",
+    "blocklists/amazon-rpz.zone": "46d70fd1674aa928867b6b2624eef89e71f715a68cd9684beb7616c0f151c721",
     "blocklists/smart-tv.txt": "c2bef8f134123379adaf388dbe93fed1e4f7f457f4748a27d18820a0f16d1c56",
     "blocklists/smart-tv-domains.txt": "8f6dfdbf429cbf5391086428b9cfc607c5ffbf4a14956255378bef44ce8d1fd5",
     "blocklists/smart-tv-hosts.txt": "c1af563526a5ea213e754d1a0ddeebe3a548b9195e0104e4f7c5c981fe2977ab",
     "blocklists/smart-tv-dnsmasq.conf": "9b9d5c98664fb6604eb357e7aa8fb7cd0b4506fcfe88fb2f03c154f9773ca549",
     "blocklists/smart-tv-unbound.conf": "d686ef64b8fa611a7de147c9c16f983e1621270aabcf0016e6cece83e226a65e",
-    "blocklists/smart-tv-rpz.zone": "85b097321c93a9d4c3b8d239b9a0509a9889397967c53c1ff0419541b9cc31f6",
+    "blocklists/smart-tv-rpz.zone": "30006f4b350660eaa2c1d952caf2dbb20029aed0b052d989af9c08e60fb74991",
     "blocklists/cryptomining.txt": "e90e48724290489ebf4d1daa696c7718eba1abd3bdb027e9a2ed63b3372a9e1f",
     "blocklists/cryptomining-domains.txt": "9e5345c03a4ce2f925b016c2c21f4650c2e2ef94887c9f1d60bf8d398c2c78a1",
     "blocklists/cryptomining-hosts.txt": "b682220a8f37e2108a2941f309f482590af470e1dbe40aad9ff6368c205a67c6",
     "blocklists/cryptomining-dnsmasq.conf": "be5010010e72261e6407951c0714325c97d23699cbe3e6f90dccfe3da643042f",
     "blocklists/cryptomining-unbound.conf": "92bf2a4d7fd862a20df5f121274a06282c9a4ec1d1db197041013de3a0a1aae0",
-    "blocklists/cryptomining-rpz.zone": "b37339a0cae7d14a9100fec2e0788d20c9fdf4a8fdb740a2e92031660196205d",
-    "blocklists/phishing.txt": "b806aa7a42bfc7443ade97fabac45ef42ca3fe97af050bbb46734534a8d59df5",
-    "blocklists/phishing-domains.txt": "a7e1f9e9bc0fbf779352392e8369832512b41c88b140d09b3b0168b58f6c8c97",
-    "blocklists/phishing-hosts.txt": "b955e7ad8d5508ed9cae8f0d3db743d2f62ff126a02fde4d8cfa0cd20b7d5253",
-    "blocklists/phishing-dnsmasq.conf": "59bab36c5c9e204d24bf33e520211ee7293fe0195994faf2e1656f7eb8990a6d",
-    "blocklists/phishing-unbound.conf": "42bef01f391bfa763f87187d362fedaca77e033879db5ef24d28ebd07b4e520f",
-    "blocklists/phishing-rpz.zone": "96399e0363a4314023f57e6c3e8dec8ca74b995b2013fdcfc94fbf438d749be0",
-    "blocklists/malware.txt": "ccb193d707db652bafb2619302e03dfd60d0a2ceb06e947bacaa60cb1f5a9245",
-    "blocklists/malware-domains.txt": "245087ae18298ec595939c45f9c94fc612df57cd8e46e9ab758355e34804557c",
-    "blocklists/malware-hosts.txt": "2c3e6e057eca3f34292d07e67a521047535875e98b17103d387e747478021147",
-    "blocklists/malware-dnsmasq.conf": "d9d478be521fb36ac550413172332d85ba5fd19b24d205b053f6c26aaacd7bf5",
-    "blocklists/malware-unbound.conf": "665c4fa52718c75d8d87364b9c18c497392369b7579a43a51b09432be0f24ab4",
-    "blocklists/malware-rpz.zone": "b484a275a63646db91bc26f4d411f7033f5c5932b8175ddac8110c796f816b80"
+    "blocklists/cryptomining-rpz.zone": "d639e22591b49bbc3534f3b87d1dd148cb57373ec5a19ebc5d72699eb18d34ba",
+    "blocklists/phishing.txt": "0936fee48d2d24aa3ff2e30b0c150dcc3ccb9bcf881eaefe943be50af17f9a6f",
+    "blocklists/phishing-domains.txt": "5c1e713dcdac86a65f85069a73439cf338aae01abf6a6f16a81352024a3d531d",
+    "blocklists/phishing-hosts.txt": "0b37bb29b93919d390d04541f34e47349c3a8088b133ab877fe980efc4711a04",
+    "blocklists/phishing-dnsmasq.conf": "764e7210ffbb2cdf9e3b92f2a8f8f1dc9d44d268fa84d6f01f728253bcd9842f",
+    "blocklists/phishing-unbound.conf": "8c4d39d5a65cac3c79b17c60c39417729fa6fc7ea05074db09baca60dd826a3c",
+    "blocklists/phishing-rpz.zone": "068518382a9483dcb12119987c23af38e47bdf92c11f6985f304a1b20521b9f2",
+    "blocklists/malware.txt": "f34ac4a86fc1eabd6a1fada10fa06e4f851c074b3d2109b0f4f23e521c036363",
+    "blocklists/malware-domains.txt": "80f8ff5289db41bd4f96d8d1a2fb6fdd6a7e51ddf4a9a9d2c0f60818d9e992d6",
+    "blocklists/malware-hosts.txt": "2e78472c2ccd65f189c6c4b6300f29d309575e9b92597a4805dff19b4dba738d",
+    "blocklists/malware-dnsmasq.conf": "9c8ae607d672a7eefd822d84127cad22d99cc0901f2a5c2cd328e425b585d53c",
+    "blocklists/malware-unbound.conf": "7bcaa7e5ae4dfa9974740916a391aab368c4c41e46380ad61444f06c74491ce9",
+    "blocklists/malware-rpz.zone": "2e7f203a642fc286a6ab1030d20c4e20fc2ce76f73815d45da9bed2314849421"
   }
 }
