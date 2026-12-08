@@ -1,6 +1,6 @@
 ; AVRXT Safeguard; GPL-3.0; see NOTICE
 $TTL 60
-@ IN SOA localhost. hostmaster.localhost. ( 1796650917 3600 600 86400 60 )
+@ IN SOA localhost. hostmaster.localhost. ( 1796740570 3600 600 86400 60 )
 @ IN NS localhost.
 ad-growth-in.heytapmobile.com CNAME .
 *.ad-growth-in.heytapmobile.com CNAME .
@@ -364,48 +364,6 @@ conf-in-dc.heytapmobile.com CNAME .
 *.conf-in-dc.heytapmobile.com CNAME .
 conf-sg-dc.heytapdl.com CNAME .
 *.conf-sg-dc.heytapdl.com CNAME .
-conn-service-cn-03.allawntech.com CNAME .
-*.conn-service-cn-03.allawntech.com CNAME .
-conn-service-cn-04.allawntech.com CNAME .
-*.conn-service-cn-04.allawntech.com CNAME .
-conn-service-cn-05.allawntech.com CNAME .
-*.conn-service-cn-05.allawntech.com CNAME .
-conn-service-cn-07.allawntech.com CNAME .
-*.conn-service-cn-07.allawntech.com CNAME .
-conn-service-cn-08.allawntech.com CNAME .
-*.conn-service-cn-08.allawntech.com CNAME .
-conn-service-eu-03.allawnos.com CNAME .
-*.conn-service-eu-03.allawnos.com CNAME .
-conn-service-eu-04.allawnos.com CNAME .
-*.conn-service-eu-04.allawnos.com CNAME .
-conn-service-eu-05.allawnos.com CNAME .
-*.conn-service-eu-05.allawnos.com CNAME .
-conn-service-eu-07.allawnos.com CNAME .
-*.conn-service-eu-07.allawnos.com CNAME .
-conn-service-eu-08.allawnos.com CNAME .
-*.conn-service-eu-08.allawnos.com CNAME .
-conn-service-gl-01.allawntech.com CNAME .
-*.conn-service-gl-01.allawntech.com CNAME .
-conn-service-in-03.allawnos.com CNAME .
-*.conn-service-in-03.allawnos.com CNAME .
-conn-service-in-04.allawnos.com CNAME .
-*.conn-service-in-04.allawnos.com CNAME .
-conn-service-in-05.allawnos.com CNAME .
-*.conn-service-in-05.allawnos.com CNAME .
-conn-service-in-07.allawnos.com CNAME .
-*.conn-service-in-07.allawnos.com CNAME .
-conn-service-in-08.allawnos.com CNAME .
-*.conn-service-in-08.allawnos.com CNAME .
-conn-service-us-03.allawnos.com CNAME .
-*.conn-service-us-03.allawnos.com CNAME .
-conn-service-us-04.allawnos.com CNAME .
-*.conn-service-us-04.allawnos.com CNAME .
-conn-service-us-05.allawnos.com CNAME .
-*.conn-service-us-05.allawnos.com CNAME .
-conn-service-us-07.allawnos.com CNAME .
-*.conn-service-us-07.allawnos.com CNAME .
-conn-service-us-08.allawnos.com CNAME .
-*.conn-service-us-08.allawnos.com CNAME .
 conn1.coloros.com CNAME .
 *.conn1.coloros.com CNAME .
 conn2.coloros.com CNAME .
