@@ -1,6 +1,6 @@
 ; AVRXT Safeguard; GPL-3.0; see NOTICE
 $TTL 60
-@ IN SOA localhost. hostmaster.localhost. ( 1796835341 3600 600 86400 60 )
+@ IN SOA localhost. hostmaster.localhost. ( 1796927222 3600 600 86400 60 )
 @ IN NS localhost.
 acfeedbackws.icloud.com CNAME .
 *.acfeedbackws.icloud.com CNAME .
@@ -16,8 +16,6 @@ api-adservices.apple.com CNAME .
 *.api-adservices.apple.com CNAME .
 app-events.infoapps.apple.com CNAME .
 *.app-events.infoapps.apple.com CNAME .
-applemediaservices.com CNAME .
-*.applemediaservices.com CNAME .
 beacon.shazam.com CNAME .
 *.beacon.shazam.com CNAME .
 books-analytics-events.apple.com CNAME .

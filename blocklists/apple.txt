@@ -1,7 +1,7 @@
 ! Title: AVRXT Safeguard Apple
 ! Homepage: https://github.com/aviorxt/safeguard
 ! License: GPL-3.0; MIT notices in licenses/; see NOTICE
-! Modified aggregation of reviewed upstream lists; 99 unique domains
+! Modified aggregation of reviewed upstream lists; 98 unique domains
 ! Expires: 1 day
 ||acfeedbackws.icloud.com^
 ||ads.apple.com^
@@ -10,7 +10,6 @@
 ||aios-otel-collector.g.apple.com^
 ||api-adservices.apple.com^
 ||app-events.infoapps.apple.com^
-||applemediaservices.com^
 ||beacon.shazam.com^
 ||books-analytics-events.apple.com^
 ||cdn-xp-ingest-ab.v.aaplimg.com^
