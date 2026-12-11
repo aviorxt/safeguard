@@ -1,6 +1,6 @@
 ; AVRXT Safeguard; GPL-3.0; see NOTICE
 $TTL 60
-@ IN SOA localhost. hostmaster.localhost. ( 1796927222 3600 600 86400 60 )
+@ IN SOA localhost. hostmaster.localhost. ( 1797018304 3600 600 86400 60 )
 @ IN NS localhost.
 0.0n.ee CNAME .
 *.0.0n.ee CNAME .
@@ -2058,8 +2058,6 @@ discord-activities.com CNAME .
 *.discord-activities.com CNAME .
 discord.co CNAME .
 *.discord.co CNAME .
-discord.com CNAME .
-*.discord.com CNAME .
 discord.design CNAME .
 *.discord.design CNAME .
 discord.dev CNAME .
@@ -2082,8 +2080,6 @@ discordactivities.com CNAME .
 *.discordactivities.com CNAME .
 discordapp.com CNAME .
 *.discordapp.com CNAME .
-discordapp.io CNAME .
-*.discordapp.io CNAME .
 discordapp.net CNAME .
 *.discordapp.net CNAME .
 discordcdn.com CNAME .
@@ -6230,8 +6226,6 @@ linuxlab.sh CNAME .
 *.linuxlab.sh CNAME .
 linuxrocks.online CNAME .
 *.linuxrocks.online CNAME .
-linuxserver.io CNAME .
-*.linuxserver.io CNAME .
 linz.city CNAME .
 *.linz.city CNAME .
 lipn.info CNAME .
@@ -7368,6 +7362,8 @@ mastodon.liersch.it CNAME .
 *.mastodon.liersch.it CNAME .
 mastodon.linuxmuster.net CNAME .
 *.mastodon.linuxmuster.net CNAME .
+mastodon.linuxserver.io CNAME .
+*.mastodon.linuxserver.io CNAME .
 mastodon.lithium03.info CNAME .
 *.mastodon.lithium03.info CNAME .
 mastodon.lli.be CNAME .
@@ -9574,8 +9570,6 @@ nitter.jaydenha.uk CNAME .
 *.nitter.jaydenha.uk CNAME .
 nitter.jinvic.top CNAME .
 *.nitter.jinvic.top CNAME .
-nitter.kareem.one CNAME .
-*.nitter.kareem.one CNAME .
 nitter.klinger.codes CNAME .
 *.nitter.klinger.codes CNAME .
 nitter.kovalev.works CNAME .
@@ -10256,8 +10250,6 @@ peertube.10mn.space CNAME .
 *.peertube.10mn.space CNAME .
 peertube.1312.media CNAME .
 *.peertube.1312.media CNAME .
-peertube.ai6yr.org CNAME .
-*.peertube.ai6yr.org CNAME .
 peertube.anduin.net CNAME .
 *.peertube.anduin.net CNAME .
 peertube.anon-kenkai.com CNAME .
@@ -12318,8 +12310,6 @@ snapads.com CNAME .
 *.snapads.com CNAME .
 snapchat.com CNAME .
 *.snapchat.com CNAME .
-snapkit.co CNAME .
-*.snapkit.co CNAME .
 snapkit.com CNAME .
 *.snapkit.com CNAME .
 snapmap.com CNAME .

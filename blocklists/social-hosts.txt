@@ -1027,7 +1027,6 @@
 0.0.0.0 discontent.fedward.org
 0.0.0.0 discord-activities.com
 0.0.0.0 discord.co
-0.0.0.0 discord.com
 0.0.0.0 discord.design
 0.0.0.0 discord.dev
 0.0.0.0 discord.gg
@@ -1039,7 +1038,6 @@
 0.0.0.0 discord.tools
 0.0.0.0 discordactivities.com
 0.0.0.0 discordapp.com
-0.0.0.0 discordapp.io
 0.0.0.0 discordapp.net
 0.0.0.0 discordcdn.com
 0.0.0.0 discordian.social
@@ -3113,7 +3111,6 @@
 0.0.0.0 linuxhotel.social
 0.0.0.0 linuxlab.sh
 0.0.0.0 linuxrocks.online
-0.0.0.0 linuxserver.io
 0.0.0.0 linz.city
 0.0.0.0 lipn.info
 0.0.0.0 lire.im
@@ -3682,6 +3679,7 @@
 0.0.0.0 mastodon.libresilicon.com
 0.0.0.0 mastodon.liersch.it
 0.0.0.0 mastodon.linuxmuster.net
+0.0.0.0 mastodon.linuxserver.io
 0.0.0.0 mastodon.lithium03.info
 0.0.0.0 mastodon.lli.be
 0.0.0.0 mastodon.lmddc.lu
@@ -4785,7 +4783,6 @@
 0.0.0.0 nitter.iysbdt.xyz
 0.0.0.0 nitter.jaydenha.uk
 0.0.0.0 nitter.jinvic.top
-0.0.0.0 nitter.kareem.one
 0.0.0.0 nitter.klinger.codes
 0.0.0.0 nitter.kovalev.works
 0.0.0.0 nitter.kro.kr
@@ -5126,7 +5123,6 @@
 0.0.0.0 peertube.0011.lt
 0.0.0.0 peertube.10mn.space
 0.0.0.0 peertube.1312.media
-0.0.0.0 peertube.ai6yr.org
 0.0.0.0 peertube.anduin.net
 0.0.0.0 peertube.anon-kenkai.com
 0.0.0.0 peertube.arch-linux.cz
@@ -6157,7 +6153,6 @@
 0.0.0.0 snap-dev.net
 0.0.0.0 snapads.com
 0.0.0.0 snapchat.com
-0.0.0.0 snapkit.co
 0.0.0.0 snapkit.com
 0.0.0.0 snapmap.com
 0.0.0.0 snapmap.org
