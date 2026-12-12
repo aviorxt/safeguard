@@ -1,16 +1,11 @@
 ! Title: AVRXT Safeguard Smart TV
 ! Homepage: https://github.com/aviorxt/safeguard
 ! License: GPL-3.0; MIT notices in licenses/; see NOTICE
-! Modified aggregation of reviewed upstream lists; 523 unique domains
+! Modified aggregation of reviewed upstream lists; 517 unique domains
 ! Expires: 1 day
 ||acr.roku.com^
 ||ad-eng.prod.rpay.int.roku.com^
 ||ad-eng.staging.rpay.int.roku.com^
-||adeng-identity-prod3.bdp.roku.com^
-||adeng-looker-bi-oneview-prod-1001.bdp.roku.com^
-||adeng-looker-dev-1001.bdp.roku.com^
-||adeng-looker-dev-1003.bdp.roku.com^
-||adi-airflow.bdp.roku.com^
 ||ads-aka-us-east-1.delivery.roku.com^
 ||ads-aka-us-west-2.delivery.roku.com^
 ||ads-cf-us-east-1.delivery.roku.com^
@@ -211,7 +206,6 @@
 ||ge-info-lgsmartad-com.aws-prd.net^
 ||gh-ad-lgsmartad-com.aws-prd.net^
 ||gh-info-lgsmartad-com.aws-prd.net^
-||giga.logs.staging.roku.com^
 ||gm-ad-lgsmartad-com.aws-prd.net^
 ||gm-info-lgsmartad-com.aws-prd.net^
 ||gm-rdx2-lgtvsdp-com.aws-prd.net^
@@ -283,6 +277,7 @@
 ||ke-rdx2-lgtvsdp-com.aws-prd.net^
 ||kg-ad-lgsmartad-com.aws-prd.net^
 ||kg-info-lgsmartad-com.aws-prd.net^
+||kg-rdx2-lgtvsdp-com.aws-prd.net^
 ||kh-ad-lgsmartad-com.aws-prd.net^
 ||kh-info-lgsmartad-com.aws-prd.net^
 ||kh-rdx2-lgtvsdp-com.aws-prd.net^
@@ -305,10 +300,9 @@
 ||li-rdx2-lgtvsdp-com.aws-prd.net^
 ||lk-ad-lgsmartad-com.aws-prd.net^
 ||lk-info-lgsmartad-com.aws-prd.net^
-||logs.dev.sr.roku.com^
 ||logs.prod.ap.int.roku.com^
 ||logs.roku.com^
-||logs.sr.roku.com^
+||logs.staging.roku.com^
 ||ls-ad-lgsmartad-com.aws-prd.net^
 ||ls-info-lgsmartad-com.aws-prd.net^
 ||lt-ad-lgsmartad-com.aws-prd.net^

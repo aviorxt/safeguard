@@ -1,6 +1,6 @@
 ; AVRXT Safeguard; GPL-3.0; see NOTICE
 $TTL 60
-@ IN SOA localhost. hostmaster.localhost. ( 1797018304 3600 600 86400 60 )
+@ IN SOA localhost. hostmaster.localhost. ( 1797100006 3600 600 86400 60 )
 @ IN NS localhost.
 acr-au-prd.samsungcloud.tv CNAME .
 *.acr-au-prd.samsungcloud.tv CNAME .
@@ -38,10 +38,6 @@ analytics.samsungedo.com CNAME .
 *.analytics.samsungedo.com CNAME .
 analytics.samsungknox.com CNAME .
 *.analytics.samsungknox.com CNAME .
-api-analytics-qa.samsungknox.com CNAME .
-*.api-analytics-qa.samsungknox.com CNAME .
-api-samsung.swypeconnect.com CNAME .
-*.api-samsung.swypeconnect.com CNAME .
 api.runestone.samsung.com CNAME .
 *.api.runestone.samsung.com CNAME .
 apu.samsungelectronics.com CNAME .
@@ -118,8 +114,6 @@ invitation.samsungiotcloud.com CNAME .
 *.invitation.samsungiotcloud.com CNAME .
 kpu.samsungelectronics.com CNAME .
 *.kpu.samsungelectronics.com CNAME .
-lbs-samsung.swypeconnect.com CNAME .
-*.lbs-samsung.swypeconnect.com CNAME .
 lp.americas.business.samsung.com CNAME .
 *.lp.americas.business.samsung.com CNAME .
 lp.apac.business.samsung.com CNAME .
@@ -130,8 +124,6 @@ lp.smartbusiness.samsung.com CNAME .
 *.lp.smartbusiness.samsung.com CNAME .
 matomo.samsungsdibs.at CNAME .
 *.matomo.samsungsdibs.at CNAME .
-metric.account-samsung.com CNAME .
-*.metric.account-samsung.com CNAME .
 moai-dev-samsung.com CNAME .
 *.moai-dev-samsung.com CNAME .
 nmetrics.samsung.com CNAME .
@@ -200,8 +192,6 @@ samsungafrica.demdex.net CNAME .
 *.samsungafrica.demdex.net CNAME .
 samsungafrica.tt.omtrdc.net CNAME .
 *.samsungafrica.tt.omtrdc.net CNAME .
-samsungallstore.com CNAME .
-*.samsungallstore.com CNAME .
 samsungau.api.useinsider.com CNAME .
 *.samsungau.api.useinsider.com CNAME .
 samsungau.demdex.net CNAME .
