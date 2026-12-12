@@ -1,6 +1,6 @@
 ; AVRXT Safeguard; GPL-3.0; see NOTICE
 $TTL 60
-@ IN SOA localhost. hostmaster.localhost. ( 1797018304 3600 600 86400 60 )
+@ IN SOA localhost. hostmaster.localhost. ( 1797100006 3600 600 86400 60 )
 @ IN NS localhost.
 acr.roku.com CNAME .
 *.acr.roku.com CNAME .
@@ -8,16 +8,6 @@ ad-eng.prod.rpay.int.roku.com CNAME .
 *.ad-eng.prod.rpay.int.roku.com CNAME .
 ad-eng.staging.rpay.int.roku.com CNAME .
 *.ad-eng.staging.rpay.int.roku.com CNAME .
-adeng-identity-prod3.bdp.roku.com CNAME .
-*.adeng-identity-prod3.bdp.roku.com CNAME .
-adeng-looker-bi-oneview-prod-1001.bdp.roku.com CNAME .
-*.adeng-looker-bi-oneview-prod-1001.bdp.roku.com CNAME .
-adeng-looker-dev-1001.bdp.roku.com CNAME .
-*.adeng-looker-dev-1001.bdp.roku.com CNAME .
-adeng-looker-dev-1003.bdp.roku.com CNAME .
-*.adeng-looker-dev-1003.bdp.roku.com CNAME .
-adi-airflow.bdp.roku.com CNAME .
-*.adi-airflow.bdp.roku.com CNAME .
 ads-aka-us-east-1.delivery.roku.com CNAME .
 *.ads-aka-us-east-1.delivery.roku.com CNAME .
 ads-aka-us-west-2.delivery.roku.com CNAME .
@@ -418,8 +408,6 @@ gh-ad-lgsmartad-com.aws-prd.net CNAME .
 *.gh-ad-lgsmartad-com.aws-prd.net CNAME .
 gh-info-lgsmartad-com.aws-prd.net CNAME .
 *.gh-info-lgsmartad-com.aws-prd.net CNAME .
-giga.logs.staging.roku.com CNAME .
-*.giga.logs.staging.roku.com CNAME .
 gm-ad-lgsmartad-com.aws-prd.net CNAME .
 *.gm-ad-lgsmartad-com.aws-prd.net CNAME .
 gm-info-lgsmartad-com.aws-prd.net CNAME .
@@ -562,6 +550,8 @@ kg-ad-lgsmartad-com.aws-prd.net CNAME .
 *.kg-ad-lgsmartad-com.aws-prd.net CNAME .
 kg-info-lgsmartad-com.aws-prd.net CNAME .
 *.kg-info-lgsmartad-com.aws-prd.net CNAME .
+kg-rdx2-lgtvsdp-com.aws-prd.net CNAME .
+*.kg-rdx2-lgtvsdp-com.aws-prd.net CNAME .
 kh-ad-lgsmartad-com.aws-prd.net CNAME .
 *.kh-ad-lgsmartad-com.aws-prd.net CNAME .
 kh-info-lgsmartad-com.aws-prd.net CNAME .
@@ -606,14 +596,12 @@ lk-ad-lgsmartad-com.aws-prd.net CNAME .
 *.lk-ad-lgsmartad-com.aws-prd.net CNAME .
 lk-info-lgsmartad-com.aws-prd.net CNAME .
 *.lk-info-lgsmartad-com.aws-prd.net CNAME .
-logs.dev.sr.roku.com CNAME .
-*.logs.dev.sr.roku.com CNAME .
 logs.prod.ap.int.roku.com CNAME .
 *.logs.prod.ap.int.roku.com CNAME .
 logs.roku.com CNAME .
 *.logs.roku.com CNAME .
-logs.sr.roku.com CNAME .
-*.logs.sr.roku.com CNAME .
+logs.staging.roku.com CNAME .
+*.logs.staging.roku.com CNAME .
 ls-ad-lgsmartad-com.aws-prd.net CNAME .
 *.ls-ad-lgsmartad-com.aws-prd.net CNAME .
 ls-info-lgsmartad-com.aws-prd.net CNAME .

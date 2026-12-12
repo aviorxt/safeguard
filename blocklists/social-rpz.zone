@@ -1,6 +1,6 @@
 ; AVRXT Safeguard; GPL-3.0; see NOTICE
 $TTL 60
-@ IN SOA localhost. hostmaster.localhost. ( 1797018304 3600 600 86400 60 )
+@ IN SOA localhost. hostmaster.localhost. ( 1797100006 3600 600 86400 60 )
 @ IN NS localhost.
 0.0n.ee CNAME .
 *.0.0n.ee CNAME .
@@ -58,8 +58,6 @@ $TTL 60
 *.343max.de CNAME .
 360.cymru CNAME .
 *.360.cymru CNAME .
-39383844.xyz CNAME .
-*.39383844.xyz CNAME .
 39sounds.net CNAME .
 *.39sounds.net CNAME .
 3dp.chat CNAME .
@@ -296,8 +294,6 @@ aleph.land CNAME .
 *.aleph.land CNAME .
 alerts.shilohnewark.org CNAME .
 *.alerts.shilohnewark.org CNAME .
-alexme.ru CNAME .
-*.alexme.ru CNAME .
 alfredadler.social CNAME .
 *.alfredadler.social CNAME .
 algufr.com CNAME .
@@ -332,8 +328,6 @@ alpaka.social CNAME .
 *.alpaka.social CNAME .
 alquimidia.cc CNAME .
 *.alquimidia.cc CNAME .
-alt-f4.sk CNAME .
-*.alt-f4.sk CNAME .
 alteholz.social CNAME .
 *.alteholz.social CNAME .
 altgag.net CNAME .
@@ -422,6 +416,8 @@ antimatter.im CNAME .
 *.antimatter.im CNAME .
 antisocial.science CNAME .
 *.antisocial.science CNAME .
+antisocialsocialnetwork.it CNAME .
+*.antisocialsocialnetwork.it CNAME .
 anubeloredelana.art CNAME .
 *.anubeloredelana.art CNAME .
 anubis.social CNAME .
@@ -432,12 +428,8 @@ aoharu.place CNAME .
 *.aoharu.place CNAME .
 aoir.social CNAME .
 *.aoir.social CNAME .
-ap.fruity.website CNAME .
-*.ap.fruity.website CNAME .
 ap.ketsuben.red CNAME .
 *.ap.ketsuben.red CNAME .
-ap.sadboi.xyz CNAME .
-*.ap.sadboi.xyz CNAME .
 aperi.tube CNAME .
 *.aperi.tube CNAME .
 apertatube.net CNAME .
@@ -686,8 +678,6 @@ bark.lgbt CNAME .
 *.bark.lgbt CNAME .
 bark.video CNAME .
 *.bark.video CNAME .
-barkclub.xyz CNAME .
-*.barkclub.xyz CNAME .
 base.lc CNAME .
 *.base.lc CNAME .
 basilisk.gallery CNAME .
@@ -718,8 +708,8 @@ bbiz.io CNAME .
 *.bbiz.io CNAME .
 bbq.golf CNAME .
 *.bbq.golf CNAME .
-bbs.kawa-kun.com CNAME .
-*.bbs.kawa-kun.com CNAME .
+bbs.9tail.net CNAME .
+*.bbs.9tail.net CNAME .
 bcom.moe CNAME .
 *.bcom.moe CNAME .
 bdurl.com CNAME .
@@ -748,8 +738,6 @@ beep.town CNAME .
 *.beep.town CNAME .
 beepboop.one CNAME .
 *.beepboop.one CNAME .
-beer-net.cz CNAME .
-*.beer-net.cz CNAME .
 beery.beer CNAME .
 *.beery.beer CNAME .
 beeslink.com CNAME .
@@ -790,8 +778,6 @@ beta.stacky.social CNAME .
 *.beta.stacky.social CNAME .
 better.boston CNAME .
 *.better.boston CNAME .
-bettercities.top CNAME .
-*.bettercities.top CNAME .
 bewegung.social CNAME .
 *.bewegung.social CNAME .
 beyermatthias.de CNAME .
@@ -836,8 +822,6 @@ biplus.social CNAME .
 *.biplus.social CNAME .
 birb.casa CNAME .
 *.birb.casa CNAME .
-birb.site CNAME .
-*.birb.site CNAME .
 birb.space CNAME .
 *.birb.space CNAME .
 birdbox.party CNAME .
@@ -908,8 +892,6 @@ blog.andreabont.it CNAME .
 *.blog.andreabont.it CNAME .
 blog.anghenfil.de CNAME .
 *.blog.anghenfil.de CNAME .
-blog.artificial-ryan.us CNAME .
-*.blog.artificial-ryan.us CNAME .
 blog.avner.us CNAME .
 *.blog.avner.us CNAME .
 blog.bastii.nohost.me CNAME .
@@ -928,6 +910,8 @@ blog.bunk.computer CNAME .
 *.blog.bunk.computer CNAME .
 blog.byl.fr CNAME .
 *.blog.byl.fr CNAME .
+blog.chikim.com CNAME .
+*.blog.chikim.com CNAME .
 blog.cjeller.site CNAME .
 *.blog.cjeller.site CNAME .
 blog.de-lacom.be CNAME .
@@ -942,8 +926,6 @@ blog.dwickham.me.uk CNAME .
 *.blog.dwickham.me.uk CNAME .
 blog.entropie.is CNAME .
 *.blog.entropie.is CNAME .
-blog.enxada.pt CNAME .
-*.blog.enxada.pt CNAME .
 blog.eunach.scot CNAME .
 *.blog.eunach.scot CNAME .
 blog.foundmediaarchive.com CNAME .
@@ -1008,8 +990,6 @@ blog.michaeldileo.org CNAME .
 *.blog.michaeldileo.org CNAME .
 blog.morschel.org CNAME .
 *.blog.morschel.org CNAME .
-blog.nachitima.com CNAME .
-*.blog.nachitima.com CNAME .
 blog.nanoshinono.me CNAME .
 *.blog.nanoshinono.me CNAME .
 blog.niklas-meinzer.de CNAME .
@@ -1126,10 +1106,6 @@ bolha.forum CNAME .
 *.bolha.forum CNAME .
 bolha.photos CNAME .
 *.bolha.photos CNAME .
-bolha.review CNAME .
-*.bolha.review CNAME .
-bolha.tube CNAME .
-*.bolha.tube CNAME .
 bolha.us CNAME .
 *.bolha.us CNAME .
 bologna.one CNAME .
@@ -1158,6 +1134,8 @@ books.ihatebeinga.live CNAME .
 *.books.ihatebeinga.live CNAME .
 books.mxhdr.net CNAME .
 *.books.mxhdr.net CNAME .
+books.rollnotice.com CNAME .
+*.books.rollnotice.com CNAME .
 books.superawesomecorp.space CNAME .
 *.books.superawesomecorp.space CNAME .
 bookstagram.com CNAME .
@@ -1184,6 +1162,8 @@ bookwyrm.nimbus-moreti.de CNAME .
 *.bookwyrm.nimbus-moreti.de CNAME .
 bookwyrm.rollenspiel.monster CNAME .
 *.bookwyrm.rollenspiel.monster CNAME .
+boopsnoot.de CNAME .
+*.boopsnoot.de CNAME .
 borahae.love CNAME .
 *.borahae.love CNAME .
 borg.social CNAME .
@@ -1234,8 +1214,6 @@ breakfast.haus CNAME .
 *.breakfast.haus CNAME .
 breakpoint.cafe CNAME .
 *.breakpoint.cafe CNAME .
-breeze.pictures CNAME .
-*.breeze.pictures CNAME .
 breeze.town CNAME .
 *.breeze.town CNAME .
 breizh.social CNAME .
@@ -1288,8 +1266,6 @@ bunni.social CNAME .
 *.bunni.social CNAME .
 bunt.social CNAME .
 *.bunt.social CNAME .
-burgetts.net CNAME .
-*.burgetts.net CNAME .
 burma.social CNAME .
 *.burma.social CNAME .
 burn.capital CNAME .
@@ -1360,8 +1336,6 @@ cab.kemomi.me CNAME .
 *.cab.kemomi.me CNAME .
 cabanyal.social CNAME .
 *.cabanyal.social CNAME .
-cachapa.cc CNAME .
-*.cachapa.cc CNAME .
 cafe.otter.homes CNAME .
 *.cafe.otter.homes CNAME .
 cafemaple.cc CNAME .
@@ -1390,8 +1364,6 @@ camp.smolnet.org CNAME .
 *.camp.smolnet.org CNAME .
 campduffel.social CNAME .
 *.campduffel.social CNAME .
-campfyre.nickwebster.dev CNAME .
-*.campfyre.nickwebster.dev CNAME .
 canal.facil.services CNAME .
 *.canal.facil.services CNAME .
 canard.tube CNAME .
@@ -1566,6 +1538,8 @@ climatejustice.global CNAME .
 *.climatejustice.global CNAME .
 climatejustice.social CNAME .
 *.climatejustice.social CNAME .
+climax.is CNAME .
+*.climax.is CNAME .
 clip.place CNAME .
 *.clip.place CNAME .
 clips.regenpfeifer.net CNAME .
@@ -1612,8 +1586,6 @@ col.social CNAME .
 *.col.social CNAME .
 colearn.social CNAME .
 *.colearn.social CNAME .
-collapse.cat CNAME .
-*.collapse.cat CNAME .
 collapsible.systems CNAME .
 *.collapsible.systems CNAME .
 colloquium.social CNAME .
@@ -1638,6 +1610,8 @@ communick.news CNAME .
 *.communick.news CNAME .
 community.ahavaproductions.org CNAME .
 *.community.ahavaproductions.org CNAME .
+community.asin-hhc.org CNAME .
+*.community.asin-hhc.org CNAME .
 community.goodcommons.world CNAME .
 *.community.goodcommons.world CNAME .
 community.growregen.org CNAME .
@@ -1706,8 +1680,6 @@ cornichon.me CNAME .
 *.cornichon.me CNAME .
 corporaterunaways.social CNAME .
 *.corporaterunaways.social CNAME .
-corporatetravel.social CNAME .
-*.corporatetravel.social CNAME .
 correlation.zone CNAME .
 *.correlation.zone CNAME .
 corteximplant.com CNAME .
@@ -1754,6 +1726,8 @@ crank.recoil.org CNAME .
 *.crank.recoil.org CNAME .
 crashtodon.net CNAME .
 *.crashtodon.net CNAME .
+crazylab.online CNAME .
+*.crazylab.online CNAME .
 crazypeople.online CNAME .
 *.crazypeople.online CNAME .
 creative.ai CNAME .
@@ -1764,6 +1738,8 @@ creature.social CNAME .
 *.creature.social CNAME .
 creemoseducacioninclusiva.uma.es CNAME .
 *.creemoseducacioninclusiva.uma.es CNAME .
+cremebrul.ee CNAME .
+*.cremebrul.ee CNAME .
 cress.space CNAME .
 *.cress.space CNAME .
 crib.social CNAME .
@@ -1788,8 +1764,6 @@ cryptid.cafe CNAME .
 *.cryptid.cafe CNAME .
 cryptid.house CNAME .
 *.cryptid.house CNAME .
-crypto-only.org CNAME .
-*.crypto-only.org CNAME .
 csictv.csic.es CNAME .
 *.csictv.csic.es CNAME .
 csidnet.world CNAME .
@@ -1806,6 +1780,8 @@ cuddly.tube CNAME .
 *.cuddly.tube CNAME .
 cultur.social CNAME .
 *.cultur.social CNAME .
+cummunists.net CNAME .
+*.cummunists.net CNAME .
 cunnin.me CNAME .
 *.cunnin.me CNAME .
 cupoftea.social CNAME .
@@ -1840,8 +1816,6 @@ cybersecurity.theater CNAME .
 *.cybersecurity.theater CNAME .
 cybervillains.com CNAME .
 *.cybervillains.com CNAME .
-cybre.club CNAME .
-*.cybre.club CNAME .
 cycle.town CNAME .
 *.cycle.town CNAME .
 cyima.xsns.jp CNAME .
@@ -1936,12 +1910,16 @@ dec.fix.wien CNAME .
 *.dec.fix.wien CNAME .
 decentralis.social CNAME .
 *.decentralis.social CNAME .
+dedinit.ru CNAME .
+*.dedinit.ru CNAME .
 deds.social CNAME .
 *.deds.social CNAME .
 deepspace.social CNAME .
 *.deepspace.social CNAME .
 defcon.social CNAME .
 *.defcon.social CNAME .
+deff.no CNAME .
+*.deff.no CNAME .
 degrowth.social CNAME .
 *.degrowth.social CNAME .
 democracybook.club CNAME .
@@ -1974,10 +1952,14 @@ dev-friendica.mrpetovan.com CNAME .
 *.dev-friendica.mrpetovan.com CNAME .
 dev-null.sh CNAME .
 *.dev-null.sh CNAME .
+dev.pixelfed.net CNAME .
+*.dev.pixelfed.net CNAME .
 dev2.kitten-machine.club CNAME .
 *.dev2.kitten-machine.club CNAME .
 developers.live CNAME .
 *.developers.live CNAME .
+development.write.as CNAME .
+*.development.write.as CNAME .
 devhub.social CNAME .
 *.devhub.social CNAME .
 devianze.city CNAME .
@@ -2050,6 +2032,8 @@ dis-le.de CNAME .
 *.dis-le.de CNAME .
 dis.gd CNAME .
 *.dis.gd CNAME .
+dis.sociat.ing CNAME .
+*.dis.sociat.ing CNAME .
 disabled.social CNAME .
 *.disabled.social CNAME .
 discontent.fedward.org CNAME .
@@ -2116,6 +2100,8 @@ discuss.tchncs.de CNAME .
 *.discuss.tchncs.de CNAME .
 discuss.voidcentury.net CNAME .
 *.discuss.voidcentury.net CNAME .
+discuss.voxpop.observer CNAME .
+*.discuss.voxpop.observer CNAME .
 displayeurope.social CNAME .
 *.displayeurope.social CNAME .
 dissidencetv.video CNAME .
@@ -2322,8 +2308,6 @@ earthshiptv.nl CNAME .
 *.earthshiptv.nl CNAME .
 east17.org CNAME .
 *.east17.org CNAME .
-eattherich.club CNAME .
-*.eattherich.club CNAME .
 eattra.sh CNAME .
 *.eattra.sh CNAME .
 eatzeri.ch CNAME .
@@ -2382,8 +2366,12 @@ eientei.org CNAME .
 *.eientei.org CNAME .
 eigadon.net CNAME .
 *.eigadon.net CNAME .
+eight-bamboo.com CNAME .
+*.eight-bamboo.com CNAME .
 eimsbuettel.social CNAME .
 *.eimsbuettel.social CNAME .
+ein-hub-von-vielen.de CNAME .
+*.ein-hub-von-vielen.de CNAME .
 einbeck.social CNAME .
 *.einbeck.social CNAME .
 ekho.violaine.xyz CNAME .
@@ -2422,8 +2410,6 @@ embracing.space CNAME .
 *.embracing.space CNAME .
 emfcamp.org CNAME .
 *.emfcamp.org CNAME .
-emmaus-koeln.de CNAME .
-*.emmaus-koeln.de CNAME .
 emojisouko.xsns.jp CNAME .
 *.emojisouko.xsns.jp CNAME .
 en.osm.town CNAME .
@@ -2442,6 +2428,8 @@ entheoconnect.social CNAME .
 *.entheoconnect.social CNAME .
 entomophagy.world CNAME .
 *.entomophagy.world CNAME .
+entropiadaily.pl CNAME .
+*.entropiadaily.pl CNAME .
 entropysource.ru CNAME .
 *.entropysource.ru CNAME .
 eon.social CNAME .
@@ -2498,8 +2486,6 @@ eter9.com CNAME .
 *.eter9.com CNAME .
 eternalaugust.com CNAME .
 *.eternalaugust.com CNAME .
-etw.uk CNAME .
-*.etw.uk CNAME .
 eunomia-dev.consert.eee.uniwa.gr CNAME .
 *.eunomia-dev.consert.eee.uniwa.gr CNAME .
 euphorian.net CNAME .
@@ -2516,8 +2502,6 @@ eventfrontier.com CNAME .
 *.eventfrontier.com CNAME .
 everything.happens.horse CNAME .
 *.everything.happens.horse CNAME .
-evil.social CNAME .
-*.evil.social CNAME .
 eviltoast.org CNAME .
 *.eviltoast.org CNAME .
 evy.pet CNAME .
@@ -2550,8 +2534,6 @@ ezone.fun CNAME .
 *.ezone.fun CNAME .
 f-ckendehoelle.de CNAME .
 *.f-ckendehoelle.de CNAME .
-f-social.techtransthai.org CNAME .
-*.f-social.techtransthai.org CNAME .
 f.c-cha.cc CNAME .
 *.f.c-cha.cc CNAME .
 f.cz CNAME .
@@ -3262,8 +3244,6 @@ federatedfandom.net CNAME .
 *.federatedfandom.net CNAME .
 federatedhub.org CNAME .
 *.federatedhub.org CNAME .
-federation.network CNAME .
-*.federation.network CNAME .
 fedi.adamm.cc CNAME .
 *.fedi.adamm.cc CNAME .
 fedi.anarchy.moe CNAME .
@@ -3294,8 +3274,6 @@ fedi.engelise.online CNAME .
 *.fedi.engelise.online CNAME .
 fedi.epicalert.xyz CNAME .
 *.fedi.epicalert.xyz CNAME .
-fedi.flauschhaufen.jetzt CNAME .
-*.fedi.flauschhaufen.jetzt CNAME .
 fedi.fraw.st CNAME .
 *.fedi.fraw.st CNAME .
 fedi.fyralabs.com CNAME .
@@ -3312,6 +3290,8 @@ fedi.lat CNAME .
 *.fedi.lat CNAME .
 fedi.lynnesbian.space CNAME .
 *.fedi.lynnesbian.space CNAME .
+fedi.mandarynki.eu CNAME .
+*.fedi.mandarynki.eu CNAME .
 fedi.miawgogo.me CNAME .
 *.fedi.miawgogo.me CNAME .
 fedi.moegirl.live CNAME .
@@ -3358,8 +3338,6 @@ fedi.tyil.nl CNAME .
 *.fedi.tyil.nl CNAME .
 fedi.video CNAME .
 *.fedi.video CNAME .
-fedi.virtualgalleria.net CNAME .
-*.fedi.virtualgalleria.net CNAME .
 fedi.wondernetwork.com CNAME .
 *.fedi.wondernetwork.com CNAME .
 fedi.worf.win CNAME .
@@ -3428,10 +3406,14 @@ fediverse.thefloatinglab.world CNAME .
 *.fediverse.thefloatinglab.world CNAME .
 fediverse.tv CNAME .
 *.fediverse.tv CNAME .
+fediworld.de CNAME .
+*.fediworld.de CNAME .
 fediworld.social CNAME .
 *.fediworld.social CNAME .
 feed.collectivemedia.space CNAME .
 *.feed.collectivemedia.space CNAME .
+feed.thegamerselite.com CNAME .
+*.feed.thegamerselite.com CNAME .
 feedbeat.me CNAME .
 *.feedbeat.me CNAME .
 feedmirror.social CNAME .
@@ -3458,8 +3440,6 @@ ferabook.com CNAME .
 *.ferabook.com CNAME .
 feral.cafe CNAME .
 *.feral.cafe CNAME .
-ferment.site CNAME .
-*.ferment.site CNAME .
 ferretfrizz.biz CNAME .
 *.ferretfrizz.biz CNAME .
 ferrocarril.net CNAME .
@@ -3610,14 +3590,10 @@ foggyminds.com CNAME .
 *.foggyminds.com CNAME .
 folium-learning.social CNAME .
 *.folium-learning.social CNAME .
-follow.schmaller.de CNAME .
-*.follow.schmaller.de CNAME .
 fomx.social CNAME .
 *.fomx.social CNAME .
 foojay.social CNAME .
 *.foojay.social CNAME .
-foolisholivia.gay CNAME .
-*.foolisholivia.gay CNAME .
 forall.social CNAME .
 *.forall.social CNAME .
 foralltime.icu CNAME .
@@ -3630,8 +3606,6 @@ forestodon.com CNAME .
 *.forestodon.com CNAME .
 forestson.duckdns.org CNAME .
 *.forestson.duckdns.org CNAME .
-foreveryou.ng CNAME .
-*.foreveryou.ng CNAME .
 forgi.social CNAME .
 *.forgi.social CNAME .
 foros.fediverso.gal CNAME .
@@ -3738,8 +3712,6 @@ freebs.com CNAME .
 *.freebs.com CNAME .
 freedom.xsns.jp CNAME .
 *.freedom.xsns.jp CNAME .
-freedomofspee.ch CNAME .
-*.freedomofspee.ch CNAME .
 freedomtv.pro CNAME .
 *.freedomtv.pro CNAME .
 freefacebook.com CNAME .
@@ -3806,8 +3778,6 @@ friendica.kommune4.de CNAME .
 *.friendica.kommune4.de CNAME .
 friendica.me CNAME .
 *.friendica.me CNAME .
-friendica.mesnumeriques.fr CNAME .
-*.friendica.mesnumeriques.fr CNAME .
 friendica.myportal.social CNAME .
 *.friendica.myportal.social CNAME .
 friendica.namestaci.cz CNAME .
@@ -3896,8 +3866,6 @@ furca.top CNAME .
 *.furca.top CNAME .
 furnu.org CNAME .
 *.furnu.org CNAME .
-furpark.kr CNAME .
-*.furpark.kr CNAME .
 furries.club CNAME .
 *.furries.club CNAME .
 furry.engineer CNAME .
@@ -4020,6 +3988,8 @@ gempa.social CNAME .
 *.gempa.social CNAME .
 genart.social CNAME .
 *.genart.social CNAME .
+genderheretics.xyz CNAME .
+*.genderheretics.xyz CNAME .
 geneadon.social CNAME .
 *.geneadon.social CNAME .
 genealogie.social CNAME .
@@ -4050,8 +4020,6 @@ gfacecbook.com CNAME .
 *.gfacecbook.com CNAME .
 giersig.net CNAME .
 *.giersig.net CNAME .
-giesing.dev CNAME .
-*.giesing.dev CNAME .
 giesing.space CNAME .
 *.giesing.space CNAME .
 giftme.love CNAME .
@@ -4132,6 +4100,8 @@ gongran.studio CNAME .
 *.gongran.studio CNAME .
 gonk.social CNAME .
 *.gonk.social CNAME .
+goodass.dog CNAME .
+*.goodass.dog CNAME .
 goodfeeds.net CNAME .
 *.goodfeeds.net CNAME .
 goose.directory CNAME .
@@ -4144,12 +4114,8 @@ gp.miku2go.com CNAME .
 *.gp.miku2go.com CNAME .
 gp.tsukimi.club CNAME .
 *.gp.tsukimi.club CNAME .
-gr.villstudio.com CNAME .
-*.gr.villstudio.com CNAME .
 gr8.pics CNAME .
 *.gr8.pics CNAME .
-graeber.social CNAME .
-*.graeber.social CNAME .
 grafana.social CNAME .
 *.grafana.social CNAME .
 gram.social CNAME .
@@ -4456,8 +4422,6 @@ hollow.raccoon.quest CNAME .
 *.hollow.raccoon.quest CNAME .
 holm.community CNAME .
 *.holm.community CNAME .
-holm.video CNAME .
-*.holm.video CNAME .
 hom.ph CNAME .
 *.hom.ph CNAME .
 homeless.group CNAME .
@@ -4492,8 +4456,6 @@ horche.demkontinuum.de CNAME .
 *.horche.demkontinuum.de CNAME .
 horrorhub.club CNAME .
 *.horrorhub.club CNAME .
-horrortalk.social CNAME .
-*.horrortalk.social CNAME .
 hortensia.social CNAME .
 *.hortensia.social CNAME .
 hosekjan.cz CNAME .
@@ -4520,6 +4482,8 @@ howseven.social CNAME .
 *.howseven.social CNAME .
 hoya.casacamelia.xyz CNAME .
 *.hoya.casacamelia.xyz CNAME .
+hpi.social CNAME .
+*.hpi.social CNAME .
 hsfacebook.com CNAME .
 *.hsfacebook.com CNAME .
 hsnl.social CNAME .
@@ -4552,6 +4516,8 @@ hub.imikufans.com CNAME .
 *.hub.imikufans.com CNAME .
 hub.kliklak.net CNAME .
 *.hub.kliklak.net CNAME .
+hub.mesnumeriques.fr CNAME .
+*.hub.mesnumeriques.fr CNAME .
 hub.mmn.ca CNAME .
 *.hub.mmn.ca CNAME .
 hub.moon.moe CNAME .
@@ -4560,16 +4526,12 @@ hub.mtf.party CNAME .
 *.hub.mtf.party CNAME .
 hub.netzgemeinde.eu CNAME .
 *.hub.netzgemeinde.eu CNAME .
-hub.princeps-poesis.xyz CNAME .
-*.hub.princeps-poesis.xyz CNAME .
 hub.sakuragawa.moe CNAME .
 *.hub.sakuragawa.moe CNAME .
 hub.skoddie.de CNAME .
 *.hub.skoddie.de CNAME .
 hub.thechangebook.org CNAME .
 *.hub.thechangebook.org CNAME .
-hub.tschlotfeldt.de CNAME .
-*.hub.tschlotfeldt.de CNAME .
 hub.uckermark.social CNAME .
 *.hub.uckermark.social CNAME .
 hub.vilarejo.pro.br CNAME .
@@ -4588,6 +4550,8 @@ hudsonhub.social CNAME .
 *.hudsonhub.social CNAME .
 hueck.social CNAME .
 *.hueck.social CNAME .
+hunni.smithandtech.com CNAME .
+*.hunni.smithandtech.com CNAME .
 hunterlife.net CNAME .
 *.hunterlife.net CNAME .
 hunters.zone CNAME .
@@ -4600,6 +4564,8 @@ huoshanzhibo.com CNAME .
 *.huoshanzhibo.com CNAME .
 hupel.info CNAME .
 *.hupel.info CNAME .
+husaria.net CNAME .
+*.husaria.net CNAME .
 hutt.social CNAME .
 *.hutt.social CNAME .
 hvac-tf.net CNAME .
@@ -4700,6 +4666,8 @@ ikyou.xsns.jp CNAME .
 *.ikyou.xsns.jp CNAME .
 illo.social CNAME .
 *.illo.social CNAME .
+illuminati.su CNAME .
+*.illuminati.su CNAME .
 im-in.space CNAME .
 *.im-in.space CNAME .
 im.allmendenetz.de CNAME .
@@ -4772,8 +4740,6 @@ infinite.party CNAME .
 *.infinite.party CNAME .
 influence.tools CNAME .
 *.influence.tools CNAME .
-info.prou.be CNAME .
-*.info.prou.be CNAME .
 info.sabakan.industries CNAME .
 *.info.sabakan.industries CNAME .
 information.garden CNAME .
@@ -4886,8 +4852,6 @@ instagtram.com CNAME .
 *.instagtram.com CNAME .
 instagy.com CNAME .
 *.instagy.com CNAME .
-instakilo.acronet.work CNAME .
-*.instakilo.acronet.work CNAME .
 instamgram.com CNAME .
 *.instamgram.com CNAME .
 instancia.org CNAME .
@@ -4992,8 +4956,6 @@ itvplus.iiens.net CNAME .
 *.itvplus.iiens.net CNAME .
 iu.social CNAME .
 *.iu.social CNAME .
-ivie.cc CNAME .
-*.ivie.cc CNAME .
 iwatedon.net CNAME .
 *.iwatedon.net CNAME .
 iwshkey.com CNAME .
@@ -5082,8 +5044,6 @@ jubi.life CNAME .
 *.jubi.life CNAME .
 jugendtrier.de CNAME .
 *.jugendtrier.de CNAME .
-jugopiksel.top CNAME .
-*.jugopiksel.top CNAME .
 juju.house CNAME .
 *.juju.house CNAME .
 justfollow.me.uk CNAME .
@@ -5116,8 +5076,6 @@ kaliex.space CNAME .
 *.kaliex.space CNAME .
 kalli.st CNAME .
 *.kalli.st CNAME .
-kamel.social CNAME .
-*.kamel.social CNAME .
 kameuo.turtton.net CNAME .
 *.kameuo.turtton.net CNAME .
 kamloops.social CNAME .
@@ -5308,6 +5266,8 @@ kopitalk.net CNAME .
 *.kopitalk.net CNAME .
 kopiti.am CNAME .
 *.kopiti.am CNAME .
+kora.moe CNAME .
+*.kora.moe CNAME .
 koreus.social CNAME .
 *.koreus.social CNAME .
 korokoro.club CNAME .
@@ -5412,8 +5372,6 @@ lab.pixelfed.it CNAME .
 *.lab.pixelfed.it CNAME .
 lab.under-cherrytree.net CNAME .
 *.lab.under-cherrytree.net CNAME .
-labo.wovs.tk CNAME .
-*.labo.wovs.tk CNAME .
 labonneheure.ch CNAME .
 *.labonneheure.ch CNAME .
 labyrinth.zone CNAME .
@@ -5522,8 +5480,12 @@ lemdro.id CNAME .
 *.lemdro.id CNAME .
 leminal.space CNAME .
 *.leminal.space CNAME .
+lemmigrant.com CNAME .
+*.lemmigrant.com CNAME .
 lemming.megumin.org CNAME .
 *.lemming.megumin.org CNAME .
+lemmit.nyc.what.if.ua CNAME .
+*.lemmit.nyc.what.if.ua CNAME .
 lemmit.online CNAME .
 *.lemmit.online CNAME .
 lemmus.org CNAME .
@@ -5616,10 +5578,16 @@ lemmy.charles.wiki CNAME .
 *.lemmy.charles.wiki CNAME .
 lemmy.chillypenguin.net CNAME .
 *.lemmy.chillypenguin.net CNAME .
+lemmy.chloes.media CNAME .
+*.lemmy.chloes.media CNAME .
 lemmy.circenn.win CNAME .
 *.lemmy.circenn.win CNAME .
+lemmy.club CNAME .
+*.lemmy.club CNAME .
 lemmy.cnnrduncan.com CNAME .
 *.lemmy.cnnrduncan.com CNAME .
+lemmy.conorab.com CNAME .
+*.lemmy.conorab.com CNAME .
 lemmy.coupou.fr CNAME .
 *.lemmy.coupou.fr CNAME .
 lemmy.cringecollective.io CNAME .
@@ -5638,8 +5606,6 @@ lemmy.darkc0de.one CNAME .
 *.lemmy.darkc0de.one CNAME .
 lemmy.darkcanvas.com CNAME .
 *.lemmy.darkcanvas.com CNAME .
-lemmy.darvit.nl CNAME .
-*.lemmy.darvit.nl CNAME .
 lemmy.datenverkehr.org CNAME .
 *.lemmy.datenverkehr.org CNAME .
 lemmy.dbzer0.com CNAME .
@@ -5656,6 +5622,8 @@ lemmy.dougiepeart.co.uk CNAME .
 *.lemmy.dougiepeart.co.uk CNAME .
 lemmy.draktis.com CNAME .
 *.lemmy.draktis.com CNAME .
+lemmy.drath.ru CNAME .
+*.lemmy.drath.ru CNAME .
 lemmy.dryja.dev CNAME .
 *.lemmy.dryja.dev CNAME .
 lemmy.duckpond.social CNAME .
@@ -5720,6 +5688,8 @@ lemmy.halfbro.xyz CNAME .
 *.lemmy.halfbro.xyz CNAME .
 lemmy.halis.io CNAME .
 *.lemmy.halis.io CNAME .
+lemmy.halstead.host CNAME .
+*.lemmy.halstead.host CNAME .
 lemmy.hameteman.com CNAME .
 *.lemmy.hameteman.com CNAME .
 lemmy.hangdaan.com CNAME .
@@ -5758,8 +5728,6 @@ lemmy.k2pk.com CNAME .
 *.lemmy.k2pk.com CNAME .
 lemmy.keimai.space CNAME .
 *.lemmy.keimai.space CNAME .
-lemmy.keniir.wtf CNAME .
-*.lemmy.keniir.wtf CNAME .
 lemmy.kfed.org CNAME .
 *.lemmy.kfed.org CNAME .
 lemmy.killtime.online CNAME .
@@ -5768,8 +5736,6 @@ lemmy.kixago.com CNAME .
 *.lemmy.kixago.com CNAME .
 lemmy.kmoneyserver.com CNAME .
 *.lemmy.kmoneyserver.com CNAME .
-lemmy.kya.moe CNAME .
-*.lemmy.kya.moe CNAME .
 lemmy.kzkr.xyz CNAME .
 *.lemmy.kzkr.xyz CNAME .
 lemmy.labfox.fr CNAME .
@@ -5800,8 +5766,6 @@ lemmy.mair.io CNAME .
 *.lemmy.mair.io CNAME .
 lemmy.malplena.net CNAME .
 *.lemmy.malplena.net CNAME .
-lemmy.manganiello.tech CNAME .
-*.lemmy.manganiello.tech CNAME .
 lemmy.maquis196.io CNAME .
 *.lemmy.maquis196.io CNAME .
 lemmy.mariusdavid.fr CNAME .
@@ -5852,10 +5816,14 @@ lemmy.natsukashii.io CNAME .
 *.lemmy.natsukashii.io CNAME .
 lemmy.neko-in.space CNAME .
 *.lemmy.neko-in.space CNAME .
+lemmy.nekusoul.de CNAME .
+*.lemmy.nekusoul.de CNAME .
 lemmy.net.au CNAME .
 *.lemmy.net.au CNAME .
 lemmy.nexus CNAME .
 *.lemmy.nexus CNAME .
+lemmy.nikore.net CNAME .
+*.lemmy.nikore.net CNAME .
 lemmy.nocturnal.garden CNAME .
 *.lemmy.nocturnal.garden CNAME .
 lemmy.nope.ly CNAME .
@@ -5886,8 +5854,6 @@ lemmy.parastor.net CNAME .
 *.lemmy.parastor.net CNAME .
 lemmy.patton.id.au CNAME .
 *.lemmy.patton.id.au CNAME .
-lemmy.pfuschen.jetzt CNAME .
-*.lemmy.pfuschen.jetzt CNAME .
 lemmy.pi4.dad CNAME .
 *.lemmy.pi4.dad CNAME .
 lemmy.piepjes.net CNAME .
@@ -5916,6 +5882,8 @@ lemmy.razbot.xyz CNAME .
 *.lemmy.razbot.xyz CNAME .
 lemmy.reepay.org CNAME .
 *.lemmy.reepay.org CNAME .
+lemmy.reverenddoom.com CNAME .
+*.lemmy.reverenddoom.com CNAME .
 lemmy.rochegmr.com CNAME .
 *.lemmy.rochegmr.com CNAME .
 lemmy.runesmite.com CNAME .
@@ -5970,8 +5938,6 @@ lemmy.t-rg.ws CNAME .
 *.lemmy.t-rg.ws CNAME .
 lemmy.tauata.com CNAME .
 *.lemmy.tauata.com CNAME .
-lemmy.techtailors.net CNAME .
-*.lemmy.techtailors.net CNAME .
 lemmy.teqqy.de CNAME .
 *.lemmy.teqqy.de CNAME .
 lemmy.tgxn.net CNAME .
@@ -6052,8 +6018,6 @@ lemy.nl CNAME .
 *.lemy.nl CNAME .
 leo.patiosocial.es CNAME .
 *.leo.patiosocial.es CNAME .
-lepoulsdumonde.com CNAME .
-*.lepoulsdumonde.com CNAME .
 lesbian.school CNAME .
 *.lesbian.school CNAME .
 leselog.de CNAME .
@@ -6066,8 +6030,6 @@ level-up.zone CNAME .
 *.level-up.zone CNAME .
 lewacki.space CNAME .
 *.lewacki.space CNAME .
-lez.ovh CNAME .
-*.lez.ovh CNAME .
 lgbt.earth CNAME .
 *.lgbt.earth CNAME .
 lgbtqia.space CNAME .
@@ -6242,8 +6204,6 @@ live-theater.net CNAME .
 *.live-theater.net CNAME .
 live.acarsdrama.com CNAME .
 *.live.acarsdrama.com CNAME .
-live.oldskool.fi CNAME .
-*.live.oldskool.fi CNAME .
 live.solari.com CNAME .
 *.live.solari.com CNAME .
 livellosegreto.it CNAME .
@@ -6258,6 +6218,8 @@ livers.jp CNAME .
 *.livers.jp CNAME .
 livho.uber.space CNAME .
 *.livho.uber.space CNAME .
+lizards.live CNAME .
+*.lizards.live CNAME .
 ljs.social CNAME .
 *.ljs.social CNAME .
 lm.boing.icu CNAME .
@@ -6266,6 +6228,8 @@ lm.inu.is CNAME .
 *.lm.inu.is CNAME .
 lm.mlfh.org CNAME .
 *.lm.mlfh.org CNAME .
+lm.omaera.org CNAME .
+*.lm.omaera.org CNAME .
 lm.preferlinux.de CNAME .
 *.lm.preferlinux.de CNAME .
 lm.tros.org CNAME .
@@ -6298,8 +6262,6 @@ lokalmedial.de CNAME .
 *.lokalmedial.de CNAME .
 lokyoski.casacamelia.xyz CNAME .
 *.lokyoski.casacamelia.xyz CNAME .
-lol.as CNAME .
-*.lol.as CNAME .
 lol.lobos.lol CNAME .
 *.lol.lobos.lol CNAME .
 loli.church CNAME .
@@ -6316,14 +6278,14 @@ lookup.citizenskies.com CNAME .
 *.lookup.citizenskies.com CNAME .
 looky.com CNAME .
 *.looky.com CNAME .
-loop.neok.me CNAME .
-*.loop.neok.me CNAME .
 loquendotv.net CNAME .
 *.loquendotv.net CNAME .
 loquendotv.zsh.jp CNAME .
 *.loquendotv.zsh.jp CNAME .
 lor.sh CNAME .
 *.lor.sh CNAME .
+lorebound.club CNAME .
+*.lorebound.club CNAME .
 lostpod.space CNAME .
 *.lostpod.space CNAME .
 lotuseffect.social CNAME .
@@ -6340,8 +6302,6 @@ loveinfocus.photos CNAME .
 *.loveinfocus.photos CNAME .
 lowtech.li CNAME .
 *.lowtech.li CNAME .
-ls-freunde.d-empires.de CNAME .
-*.ls-freunde.d-empires.de CNAME .
 lsbt.me CNAME .
 *.lsbt.me CNAME .
 lsngl.us CNAME .
@@ -6350,8 +6310,6 @@ lty.f5.si CNAME .
 *.lty.f5.si CNAME .
 lubbock.social CNAME .
 *.lubbock.social CNAME .
-lucha.nyc CNAME .
-*.lucha.nyc CNAME .
 ludosphere.fr CNAME .
 *.ludosphere.fr CNAME .
 lutaines.eu CNAME .
@@ -6392,8 +6350,12 @@ m.chino.tw CNAME .
 *.m.chino.tw CNAME .
 m.cmx.im CNAME .
 *.m.cmx.im CNAME .
+m.consultatron.com CNAME .
+*.m.consultatron.com CNAME .
 m.contextmode.xyz CNAME .
 *.m.contextmode.xyz CNAME .
+m.coolhost.fr CNAME .
+*.m.coolhost.fr CNAME .
 m.d3bu.net CNAME .
 *.m.d3bu.net CNAME .
 m.efg-ober-ramstadt.de CNAME .
@@ -6402,6 +6364,8 @@ m.einverne.info CNAME .
 *.m.einverne.info CNAME .
 m.eskey.click CNAME .
 *.m.eskey.click CNAME .
+m.fedica.com CNAME .
+*.m.fedica.com CNAME .
 m.filmfreedom.net CNAME .
 *.m.filmfreedom.net CNAME .
 m.futex.au CNAME .
@@ -6436,8 +6400,6 @@ m.nekohub.uk CNAME .
 *.m.nekohub.uk CNAME .
 m.nintendojo.fr CNAME .
 *.m.nintendojo.fr CNAME .
-m.odeioikr.com CNAME .
-*.m.odeioikr.com CNAME .
 m.okaprog.com CNAME .
 *.m.okaprog.com CNAME .
 m.otter.homes CNAME .
@@ -6564,8 +6526,8 @@ makes.hoof-paw.art CNAME .
 *.makes.hoof-paw.art CNAME .
 makka.moe CNAME .
 *.makka.moe CNAME .
-mallegolhansen.com CNAME .
-*.mallegolhansen.com CNAME .
+malison.org CNAME .
+*.malison.org CNAME .
 malu.today CNAME .
 *.malu.today CNAME .
 maly.io CNAME .
@@ -6830,6 +6792,8 @@ mastodon.adst.org CNAME .
 *.mastodon.adst.org CNAME .
 mastodon.africa CNAME .
 *.mastodon.africa CNAME .
+mastodon.ahf9.ddnss.de CNAME .
+*.mastodon.ahf9.ddnss.de CNAME .
 mastodon.allroads.social CNAME .
 *.mastodon.allroads.social CNAME .
 mastodon.amaseto.com CNAME .
@@ -6846,8 +6810,6 @@ mastodon.animint.fr CNAME .
 *.mastodon.animint.fr CNAME .
 mastodon.anteiku.mydns.jp CNAME .
 *.mastodon.anteiku.mydns.jp CNAME .
-mastodon.arabipro.net CNAME .
-*.mastodon.arabipro.net CNAME .
 mastodon.archive.org CNAME .
 *.mastodon.archive.org CNAME .
 mastodon.art CNAME .
@@ -6934,8 +6896,6 @@ mastodon.cedar-republic.com CNAME .
 *.mastodon.cedar-republic.com CNAME .
 mastodon.cemea.org CNAME .
 *.mastodon.cemea.org CNAME .
-mastodon.cemunz.de CNAME .
-*.mastodon.cemunz.de CNAME .
 mastodon.cesium.pw CNAME .
 *.mastodon.cesium.pw CNAME .
 mastodon.chanchotec.com CNAME .
@@ -7060,8 +7020,6 @@ mastodon.drkirkadams.com CNAME .
 *.mastodon.drkirkadams.com CNAME .
 mastodon.dtris.moe CNAME .
 *.mastodon.dtris.moe CNAME .
-mastodon.dungur.ru CNAME .
-*.mastodon.dungur.ru CNAME .
 mastodon.dystroy.org CNAME .
 *.mastodon.dystroy.org CNAME .
 mastodon.ecnelises.com CNAME .
@@ -7076,6 +7034,8 @@ mastodon.ee CNAME .
 *.mastodon.ee CNAME .
 mastodon.ef67daisuki.club CNAME .
 *.mastodon.ef67daisuki.club CNAME .
+mastodon.eiabea.com CNAME .
+*.mastodon.eiabea.com CNAME .
 mastodon.einfachmc.de CNAME .
 *.mastodon.einfachmc.de CNAME .
 mastodon.electric-goat.net CNAME .
@@ -7278,6 +7238,8 @@ mastodon.infinitelibraries.com CNAME .
 *.mastodon.infinitelibraries.com CNAME .
 mastodon.infodocs.eu CNAME .
 *.mastodon.infodocs.eu CNAME .
+mastodon.informa.li CNAME .
+*.mastodon.informa.li CNAME .
 mastodon.iow.social CNAME .
 *.mastodon.iow.social CNAME .
 mastodon.ir0k.de CNAME .
@@ -7324,6 +7286,8 @@ mastodon.klaaspier.nl CNAME .
 *.mastodon.klaaspier.nl CNAME .
 mastodon.kleph.eu CNAME .
 *.mastodon.kleph.eu CNAME .
+mastodon.kodesumber.com CNAME .
+*.mastodon.kodesumber.com CNAME .
 mastodon.kotet.jp CNAME .
 *.mastodon.kotet.jp CNAME .
 mastodon.kronk.info CNAME .
@@ -7378,6 +7342,8 @@ mastodon.longlandclan.id.au CNAME .
 *.mastodon.longlandclan.id.au CNAME .
 mastodon.lothlorien.net CNAME .
 *.mastodon.lothlorien.net CNAME .
+mastodon.louisematic.site CNAME .
+*.mastodon.louisematic.site CNAME .
 mastodon.lovetux.net CNAME .
 *.mastodon.lovetux.net CNAME .
 mastodon.lqx.net CNAME .
@@ -7410,6 +7376,8 @@ mastodon.makerforce.io CNAME .
 *.mastodon.makerforce.io CNAME .
 mastodon.malbela.net CNAME .
 *.mastodon.malbela.net CNAME .
+mastodon.mallegolhansen.com CNAME .
+*.mastodon.mallegolhansen.com CNAME .
 mastodon.matrix.org CNAME .
 *.mastodon.matrix.org CNAME .
 mastodon.mauve.moe CNAME .
@@ -7466,6 +7434,8 @@ mastodon.n6.io CNAME .
 *.mastodon.n6.io CNAME .
 mastodon.naiveapps.com CNAME .
 *.mastodon.naiveapps.com CNAME .
+mastodon.nashitut.ru CNAME .
+*.mastodon.nashitut.ru CNAME .
 mastodon.neat.computer CNAME .
 *.mastodon.neat.computer CNAME .
 mastodon.nekohell.eu CNAME .
@@ -7518,10 +7488,6 @@ mastodon.online CNAME .
 *.mastodon.online CNAME .
 mastodon.opencloud.lu CNAME .
 *.mastodon.opencloud.lu CNAME .
-mastodon.openedx.uliege.be CNAME .
-*.mastodon.openedx.uliege.be CNAME .
-mastodon.openriver.net CNAME .
-*.mastodon.openriver.net CNAME .
 mastodon.opportunis.me CNAME .
 *.mastodon.opportunis.me CNAME .
 mastodon.opter.org CNAME .
@@ -7648,8 +7614,6 @@ mastodon.simounet.net CNAME .
 *.mastodon.simounet.net CNAME .
 mastodon.sk CNAME .
 *.mastodon.sk CNAME .
-mastodon.sketchwave.club CNAME .
-*.mastodon.sketchwave.club CNAME .
 mastodon.skyriser.com CNAME .
 *.mastodon.skyriser.com CNAME .
 mastodon.slg-aachen.de CNAME .
@@ -7752,8 +7716,8 @@ mastodon.unmadegaming.com CNAME .
 *.mastodon.unmadegaming.com CNAME .
 mastodon.uno CNAME .
 *.mastodon.uno CNAME .
-mastodon.unwi.re CNAME .
-*.mastodon.unwi.re CNAME .
+mastodon.unsuspicious.website CNAME .
+*.mastodon.unsuspicious.website CNAME .
 mastodon.uy CNAME .
 *.mastodon.uy CNAME .
 mastodon.vaporghost.at CNAME .
@@ -7898,8 +7862,6 @@ mcrouter.org CNAME .
 *.mcrouter.org CNAME .
 mcseekeri.com CNAME .
 *.mcseekeri.com CNAME .
-md.ggtea.org CNAME .
-*.md.ggtea.org CNAME .
 md.korako.me CNAME .
 *.md.korako.me CNAME .
 md.tappedin.fm CNAME .
@@ -7922,6 +7884,8 @@ meadowlark.social CNAME .
 *.meadowlark.social CNAME .
 mecha.garden CNAME .
 *.mecha.garden CNAME .
+meclis.maamut95.com CNAME .
+*.meclis.maamut95.com CNAME .
 media.interior.edu.uy CNAME .
 *.media.interior.edu.uy CNAME .
 media.kimbook.cc CNAME .
@@ -8002,6 +7966,8 @@ meo.ws CNAME .
 *.meo.ws CNAME .
 meow.miabaka.moe CNAME .
 *.meow.miabaka.moe CNAME .
+meow.morecats.net CNAME .
+*.meow.morecats.net CNAME .
 meow.nyanpuppu.cat CNAME .
 *.meow.nyanpuppu.cat CNAME .
 meow.social CNAME .
@@ -8058,8 +8024,6 @@ mgolf.homemail.dk CNAME .
 *.mgolf.homemail.dk CNAME .
 mhz.social CNAME .
 *.mhz.social CNAME .
-mi-2503.0sakana.xyz CNAME .
-*.mi-2503.0sakana.xyz CNAME .
 mi-k.cloud CNAME .
 *.mi-k.cloud CNAME .
 mi-tempura.n8.lc CNAME .
@@ -8078,8 +8042,6 @@ mi.ap-log.net CNAME .
 *.mi.ap-log.net CNAME .
 mi.arkw.work CNAME .
 *.mi.arkw.work CNAME .
-mi.arumino-om.net CNAME .
-*.mi.arumino-om.net CNAME .
 mi.ashimitsu.net CNAME .
 *.mi.ashimitsu.net CNAME .
 mi.bisco.moe CNAME .
@@ -8206,6 +8168,8 @@ mi.wataboh.com CNAME .
 *.mi.wataboh.com CNAME .
 mi.xiexianemoxix.com CNAME .
 *.mi.xiexianemoxix.com CNAME .
+mi.youkan.uk CNAME .
+*.mi.youkan.uk CNAME .
 mi.yukioke.com CNAME .
 *.mi.yukioke.com CNAME .
 mi0.robotician.jp CNAME .
@@ -8230,8 +8194,8 @@ microblog.infinito.nexus CNAME .
 *.microblog.infinito.nexus CNAME .
 microsoftsource.social CNAME .
 *.microsoftsource.social CNAME .
-midcentury.now CNAME .
-*.midcentury.now CNAME .
+midaskey.net CNAME .
+*.midaskey.net CNAME .
 midentsolutions.com CNAME .
 *.midentsolutions.com CNAME .
 midnight.cafe CNAME .
@@ -8254,6 +8218,8 @@ milkiyatelier.quest CNAME .
 *.milkiyatelier.quest CNAME .
 milliways.social CNAME .
 *.milliways.social CNAME .
+milpamerica.org CNAME .
+*.milpamerica.org CNAME .
 milu.moe CNAME .
 *.milu.moe CNAME .
 mimiclem.me CNAME .
@@ -8264,6 +8230,8 @@ mindly.social CNAME .
 *.mindly.social CNAME .
 mineskey.xyz CNAME .
 *.mineskey.xyz CNAME .
+mini.tail7c626b.ts.net CNAME .
+*.mini.tail7c626b.ts.net CNAME .
 miniwa.moe CNAME .
 *.miniwa.moe CNAME .
 minnesotasocial.net CNAME .
@@ -8292,8 +8260,6 @@ mirus.club CNAME .
 *.mirus.club CNAME .
 misachan.net CNAME .
 *.misachan.net CNAME .
-miscellaneous.click CNAME .
-*.miscellaneous.click CNAME .
 misky.moonbunny.cafe CNAME .
 *.misky.moonbunny.cafe CNAME .
 misp-community.org CNAME .
@@ -8316,8 +8282,6 @@ misskey-test-1.yunochi.com CNAME .
 *.misskey-test-1.yunochi.com CNAME .
 misskey.04.si CNAME .
 *.misskey.04.si CNAME .
-misskey.0ae.io CNAME .
-*.misskey.0ae.io CNAME .
 misskey.0sakana.xyz CNAME .
 *.misskey.0sakana.xyz CNAME .
 misskey.106aleph.xyz CNAME .
@@ -8340,14 +8304,14 @@ misskey.adzukimame.com CNAME .
 *.misskey.adzukimame.com CNAME .
 misskey.afy.jp CNAME .
 *.misskey.afy.jp CNAME .
+misskey.amfedisr.net CNAME .
+*.misskey.amfedisr.net CNAME .
 misskey.anjara.eu CNAME .
 *.misskey.anjara.eu CNAME .
 misskey.argentum-lacrima.live-on.net CNAME .
 *.misskey.argentum-lacrima.live-on.net CNAME .
 misskey.art CNAME .
 *.misskey.art CNAME .
-misskey.artificial-ryan.us CNAME .
-*.misskey.artificial-ryan.us CNAME .
 misskey.ashigayahomura.com CNAME .
 *.misskey.ashigayahomura.com CNAME .
 misskey.assaultli.ly CNAME .
@@ -8358,6 +8322,8 @@ misskey.bearodactyl.dev CNAME .
 *.misskey.bearodactyl.dev CNAME .
 misskey.blue CNAME .
 *.misskey.blue CNAME .
+misskey.bluelacan.com CNAME .
+*.misskey.bluelacan.com CNAME .
 misskey.bocc.de CNAME .
 *.misskey.bocc.de CNAME .
 misskey.bootjp.me CNAME .
@@ -8428,8 +8394,6 @@ misskey.gg CNAME .
 *.misskey.gg CNAME .
 misskey.gingarenpo.com CNAME .
 *.misskey.gingarenpo.com CNAME .
-misskey.gothloli.club CNAME .
-*.misskey.gothloli.club CNAME .
 misskey.greent.jp CNAME .
 *.misskey.greent.jp CNAME .
 misskey.grid-space.io CNAME .
@@ -8494,8 +8458,12 @@ misskey.lehhair.net CNAME .
 *.misskey.lehhair.net CNAME .
 misskey.life CNAME .
 *.misskey.life CNAME .
+misskey.limia-branks.jp CNAME .
+*.misskey.limia-branks.jp CNAME .
 misskey.love CNAME .
 *.misskey.love CNAME .
+misskey.mamisrv.ne.jp CNAME .
+*.misskey.mamisrv.ne.jp CNAME .
 misskey.metoniwa.com CNAME .
 *.misskey.metoniwa.com CNAME .
 misskey.millegliese581.dev CNAME .
@@ -8588,6 +8556,8 @@ misskey.sakuzyo.net CNAME .
 *.misskey.sakuzyo.net CNAME .
 misskey.seitendan.com CNAME .
 *.misskey.seitendan.com CNAME .
+misskey.semikoron.work CNAME .
+*.misskey.semikoron.work CNAME .
 misskey.shinamonlifelog.uk CNAME .
 *.misskey.shinamonlifelog.uk CNAME .
 misskey.shinanoji.xyz CNAME .
@@ -8694,6 +8664,8 @@ mitir.social CNAME .
 *.mitir.social CNAME .
 mivatter.com CNAME .
 *.mivatter.com CNAME .
+miwkey.miwpayou0808.info CNAME .
+*.miwkey.miwpayou0808.info CNAME .
 mixed-reality.social CNAME .
 *.mixed-reality.social CNAME .
 mizstadon.com CNAME .
@@ -8788,6 +8760,8 @@ mkey.ryuka-lucas.net CNAME .
 *.mkey.ryuka-lucas.net CNAME .
 mkultra.x27.one CNAME .
 *.mkultra.x27.one CNAME .
+mky.268119.xyz CNAME .
+*.mky.268119.xyz CNAME .
 mlemapp.org CNAME .
 *.mlemapp.org CNAME .
 mn.siru.tokyo CNAME .
@@ -8802,6 +8776,8 @@ mochitodon.com CNAME .
 *.mochitodon.com CNAME .
 modelrailroadballast.com CNAME .
 *.modelrailroadballast.com CNAME .
+modest.com CNAME .
+*.modest.com CNAME .
 modlabs.social CNAME .
 *.modlabs.social CNAME .
 moe.cat CNAME .
@@ -8858,8 +8834,6 @@ moplemmy.fyi CNAME .
 *.moplemmy.fyi CNAME .
 moppels.bar CNAME .
 *.moppels.bar CNAME .
-morbier.foo CNAME .
-*.morbier.foo CNAME .
 moresci.sale CNAME .
 *.moresci.sale CNAME .
 morichka.xsns.jp CNAME .
@@ -8872,6 +8846,8 @@ moss.church CNAME .
 *.moss.church CNAME .
 mosslawn.space CNAME .
 *.mosslawn.space CNAME .
+motube.online CNAME .
+*.motube.online CNAME .
 mountaincommunity.co CNAME .
 *.mountaincommunity.co CNAME .
 mountains.photos CNAME .
@@ -8946,6 +8922,8 @@ mst.ramsdr.ru CNAME .
 *.mst.ramsdr.ru CNAME .
 mst.universoalterno.es CNAME .
 *.mst.universoalterno.es CNAME .
+mst3k.interlinked.me CNAME .
+*.mst3k.interlinked.me CNAME .
 mstd.ink CNAME .
 *.mstd.ink CNAME .
 mstd.katalik.lt CNAME .
@@ -9074,8 +9052,6 @@ mstdn.nrkn.fr CNAME .
 *.mstdn.nrkn.fr CNAME .
 mstdn.nursing.unibas.ch CNAME .
 *.mstdn.nursing.unibas.ch CNAME .
-mstdn.o-nature-culture.net CNAME .
-*.mstdn.o-nature-culture.net CNAME .
 mstdn.obh8.net CNAME .
 *.mstdn.obh8.net CNAME .
 mstdn.ofraglapis.net CNAME .
@@ -9216,8 +9192,6 @@ mustardon.tokyo CNAME .
 *.mustardon.tokyo CNAME .
 mutirao.social CNAME .
 *.mutirao.social CNAME .
-mutual.tls.zone CNAME .
-*.mutual.tls.zone CNAME .
 mvk.com CNAME .
 *.mvk.com CNAME .
 mvm.lol CNAME .
@@ -9236,8 +9210,6 @@ my.talesofmy.life CNAME .
 *.my.talesofmy.life CNAME .
 my0.net CNAME .
 *.my0.net CNAME .
-myamisskey.ddo.jp CNAME .
-*.myamisskey.ddo.jp CNAME .
 mycdn.me CNAME .
 *.mycdn.me CNAME .
 myce.li CNAME .
@@ -9246,8 +9218,6 @@ mycircle.events CNAME .
 *.mycircle.events CNAME .
 myfbfans.com CNAME .
 *.myfbfans.com CNAME .
-myhm.space CNAME .
-*.myhm.space CNAME .
 mylittle.boutique CNAME .
 *.mylittle.boutique CNAME .
 myna.social CNAME .
@@ -9262,6 +9232,8 @@ mystory.de-haan.cc CNAME .
 *.mystory.de-haan.cc CNAME .
 mytube.madzel.de CNAME .
 *.mytube.madzel.de CNAME .
+mytube.pyramix.ca CNAME .
+*.mytube.pyramix.ca CNAME .
 mzn-potatochips.me CNAME .
 *.mzn-potatochips.me CNAME .
 n-kaiwai.work CNAME .
@@ -9358,8 +9330,6 @@ neon.cybre.stream CNAME .
 *.neon.cybre.stream CNAME .
 neondystopia.world CNAME .
 *.neondystopia.world CNAME .
-neonphoenix.net CNAME .
-*.neonphoenix.net CNAME .
 neopaquita.es CNAME .
 *.neopaquita.es CNAME .
 neos.social CNAME .
@@ -9418,14 +9388,10 @@ news.abolish.capital CNAME .
 *.news.abolish.capital CNAME .
 news.aunsw.88.io CNAME .
 *.news.aunsw.88.io CNAME .
-news.girolab.foo CNAME .
-*.news.girolab.foo CNAME .
 news.heathenlab.net CNAME .
 *.news.heathenlab.net CNAME .
 news.idlestate.org CNAME .
 *.news.idlestate.org CNAME .
-news.piaf.im CNAME .
-*.news.piaf.im CNAME .
 newsfeed.com CNAME .
 *.newsfeed.com CNAME .
 newsie.social CNAME .
@@ -9442,8 +9408,6 @@ newwest.social CNAME .
 *.newwest.social CNAME .
 next.yncrypt.net CNAME .
 *.next.yncrypt.net CNAME .
-nextep.place451.dscloud.me CNAME .
-*.nextep.place451.dscloud.me CNAME .
 nextstop.com CNAME .
 *.nextstop.com CNAME .
 nfb.social CNAME .
@@ -9486,8 +9450,6 @@ ningen.ahoaho.jp CNAME .
 *.ningen.ahoaho.jp CNAME .
 nithecs.africa CNAME .
 *.nithecs.africa CNAME .
-nitiasa.com CNAME .
-*.nitiasa.com CNAME .
 nitter-cz.huziyan.workers.dev CNAME .
 *.nitter-cz.huziyan.workers.dev CNAME .
 nitter-tiekoetter-com.huziyan.workers.dev CNAME .
@@ -9694,8 +9656,6 @@ nojack.easydns.ca CNAME .
 *.nojack.easydns.ca CNAME .
 nomenloony.com CNAME .
 *.nomenloony.com CNAME .
-nomiss.org CNAME .
-*.nomiss.org CNAME .
 nona.social CNAME .
 *.nona.social CNAME .
 nonentity.fedicity.net CNAME .
@@ -9706,8 +9666,6 @@ nongrata.social CNAME .
 *.nongrata.social CNAME .
 nonzero.social CNAME .
 *.nonzero.social CNAME .
-noot.pingu4.me CNAME .
-*.noot.pingu4.me CNAME .
 nora.social CNAME .
 *.nora.social CNAME .
 norcal.social CNAME .
@@ -9720,8 +9678,6 @@ norden.social CNAME .
 *.norden.social CNAME .
 normal.style CNAME .
 *.normal.style CNAME .
-norrebro.space CNAME .
-*.norrebro.space CNAME .
 nosaltres.cantonada.casa CNAME .
 *.nosaltres.cantonada.casa CNAME .
 not-very.social CNAME .
@@ -9732,8 +9688,6 @@ note.lono.space CNAME .
 *.note.lono.space CNAME .
 notebook.stereofictional.com CNAME .
 *.notebook.stereofictional.com CNAME .
-notes.mroberts.me CNAME .
-*.notes.mroberts.me CNAME .
 nothing-ever.works CNAME .
 *.nothing-ever.works CNAME .
 notizie.bida.im CNAME .
@@ -9834,6 +9788,8 @@ occult.club CNAME .
 *.occult.club CNAME .
 occult.town CNAME .
 *.occult.town CNAME .
+oceanplayground.social CNAME .
+*.oceanplayground.social CNAME .
 ocw.social CNAME .
 *.ocw.social CNAME .
 odakyu.app CNAME .
@@ -10014,6 +9970,8 @@ organica.social CNAME .
 *.organica.social CNAME .
 orphaned.monster CNAME .
 *.orphaned.monster CNAME .
+ors.novababilonia.me CNAME .
+*.ors.novababilonia.me CNAME .
 ortensia-moe-moe.club CNAME .
 *.ortensia-moe-moe.club CNAME .
 orthis.social CNAME .
@@ -10102,6 +10060,8 @@ ozhika.me CNAME .
 *.ozhika.me CNAME .
 ozlabs.house CNAME .
 *.ozlabs.house CNAME .
+p-misskey.pusyuuwanko.com CNAME .
+*.p-misskey.pusyuuwanko.com CNAME .
 p.eertu.be CNAME .
 *.p.eertu.be CNAME .
 p.lu CNAME .
@@ -10170,6 +10130,8 @@ paperbay.org CNAME .
 *.paperbay.org CNAME .
 paperjale.eus CNAME .
 *.paperjale.eus CNAME .
+paradisusvoluptat.site CNAME .
+*.paradisusvoluptat.site CNAME .
 parang.apartments CNAME .
 *.parang.apartments CNAME .
 pardal.agoranet.info CNAME .
@@ -10250,6 +10212,8 @@ peertube.10mn.space CNAME .
 *.peertube.10mn.space CNAME .
 peertube.1312.media CNAME .
 *.peertube.1312.media CNAME .
+peertube.22f.uk CNAME .
+*.peertube.22f.uk CNAME .
 peertube.anduin.net CNAME .
 *.peertube.anduin.net CNAME .
 peertube.anon-kenkai.com CNAME .
@@ -10286,14 +10250,20 @@ peertube.ch CNAME .
 *.peertube.ch CNAME .
 peertube.cif.su CNAME .
 *.peertube.cif.su CNAME .
+peertube.cipherbliss.com CNAME .
+*.peertube.cipherbliss.com CNAME .
 peertube.cirkau.art CNAME .
 *.peertube.cirkau.art CNAME .
+peertube.cocamserverguild.com CNAME .
+*.peertube.cocamserverguild.com CNAME .
 peertube.communecter.org CNAME .
 *.peertube.communecter.org CNAME .
 peertube.cpy.re CNAME .
 *.peertube.cpy.re CNAME .
 peertube.dair-institute.org CNAME .
 *.peertube.dair-institute.org CNAME .
+peertube.deadpilots.net CNAME .
+*.peertube.deadpilots.net CNAME .
 peertube.debian.social CNAME .
 *.peertube.debian.social CNAME .
 peertube.designersethiques.org CNAME .
@@ -10312,8 +10282,6 @@ peertube.eus CNAME .
 *.peertube.eus CNAME .
 peertube.euskarabildua.eus CNAME .
 *.peertube.euskarabildua.eus CNAME .
-peertube.familie-berner.de CNAME .
-*.peertube.familie-berner.de CNAME .
 peertube.fenarinarsa.com CNAME .
 *.peertube.fenarinarsa.com CNAME .
 peertube.fourangrydachshunds.nohost.me CNAME .
@@ -10324,6 +10292,8 @@ peertube.gaialabs.ch CNAME .
 *.peertube.gaialabs.ch CNAME .
 peertube.gegeweb.eu CNAME .
 *.peertube.gegeweb.eu CNAME .
+peertube.gravitywell.xyz CNAME .
+*.peertube.gravitywell.xyz CNAME .
 peertube.heise.de CNAME .
 *.peertube.heise.de CNAME .
 peertube.helvetet.eu CNAME .
@@ -10338,10 +10308,14 @@ peertube.intrapology.com CNAME .
 *.peertube.intrapology.com CNAME .
 peertube.iridescent.nz CNAME .
 *.peertube.iridescent.nz CNAME .
+peertube.iriseden.eu CNAME .
+*.peertube.iriseden.eu CNAME .
 peertube.jackbot.fr CNAME .
 *.peertube.jackbot.fr CNAME .
 peertube.kawateam.fr CNAME .
 *.peertube.kawateam.fr CNAME .
+peertube.komunomo.fr CNAME .
+*.peertube.komunomo.fr CNAME .
 peertube.kx.studio CNAME .
 *.peertube.kx.studio CNAME .
 peertube.laas.fr CNAME .
@@ -10366,12 +10340,12 @@ peertube.luanti.ru CNAME .
 *.peertube.luanti.ru CNAME .
 peertube.lyceeconnecte.fr CNAME .
 *.peertube.lyceeconnecte.fr CNAME .
+peertube.lyclpg.itereva.pf CNAME .
+*.peertube.lyclpg.itereva.pf CNAME .
 peertube.marud.fr CNAME .
 *.peertube.marud.fr CNAME .
 peertube.meditationsteps.org CNAME .
 *.peertube.meditationsteps.org CNAME .
-peertube.mesnumeriques.fr CNAME .
-*.peertube.mesnumeriques.fr CNAME .
 peertube.mit.edu CNAME .
 *.peertube.mit.edu CNAME .
 peertube.mpu.edu.mo CNAME .
@@ -10380,14 +10354,14 @@ peertube.nadeko.net CNAME .
 *.peertube.nadeko.net CNAME .
 peertube.netzbegruenung.de CNAME .
 *.peertube.netzbegruenung.de CNAME .
-peertube.nodja.com CNAME .
-*.peertube.nodja.com CNAME .
 peertube.nomagic.uk CNAME .
 *.peertube.nomagic.uk CNAME .
 peertube.opencloud.lu CNAME .
 *.peertube.opencloud.lu CNAME .
 peertube.openstreetmap.fr CNAME .
 *.peertube.openstreetmap.fr CNAME .
+peertube.org CNAME .
+*.peertube.org CNAME .
 peertube.party CNAME .
 *.peertube.party CNAME .
 peertube.pix-n-chill.fr CNAME .
@@ -10434,8 +10408,6 @@ peertube.sinistraverso.org CNAME .
 *.peertube.sinistraverso.org CNAME .
 peertube.sjml.de CNAME .
 *.peertube.sjml.de CNAME .
-peertube.slat.org CNAME .
-*.peertube.slat.org CNAME .
 peertube.snarkytechlab.com CNAME .
 *.peertube.snarkytechlab.com CNAME .
 peertube.solidev.net CNAME .
@@ -10444,8 +10416,6 @@ peertube.staudt.bayern CNAME .
 *.peertube.staudt.bayern CNAME .
 peertube.stream CNAME .
 *.peertube.stream CNAME .
-peertube.tata.casa CNAME .
-*.peertube.tata.casa CNAME .
 peertube.tech CNAME .
 *.peertube.tech CNAME .
 peertube.tiennot.net CNAME .
@@ -10498,12 +10468,12 @@ pen.writefree.ly CNAME .
 *.pen.writefree.ly CNAME .
 penfount.social CNAME .
 *.penfount.social CNAME .
-penguicon.social CNAME .
-*.penguicon.social CNAME .
 pennyfeatherbooks.com CNAME .
 *.pennyfeatherbooks.com CNAME .
 pensieve.club CNAME .
 *.pensieve.club CNAME .
+penstagram.bubblec.at CNAME .
+*.penstagram.bubblec.at CNAME .
 people.kernel.org CNAME .
 *.people.kernel.org CNAME .
 peoplegroup.social CNAME .
@@ -10538,12 +10508,8 @@ pfft.lol CNAME .
 *.pfft.lol CNAME .
 phalanstere.social CNAME .
 *.phalanstere.social CNAME .
-phamhn.com CNAME .
-*.phamhn.com CNAME .
 pharmacy.puppygirl.icu CNAME .
 *.pharmacy.puppygirl.icu CNAME .
-phijkchu.com CNAME .
-*.phijkchu.com CNAME .
 philately.social CNAME .
 *.philately.social CNAME .
 phonetown.net CNAME .
@@ -10608,8 +10574,6 @@ piefed.ca CNAME .
 *.piefed.ca CNAME .
 piefed.diffrint.org CNAME .
 *.piefed.diffrint.org CNAME .
-piefed.dk CNAME .
-*.piefed.dk CNAME .
 piefed.iridescent.nz CNAME .
 *.piefed.iridescent.nz CNAME .
 piefed.keyboardvagabond.com CNAME .
@@ -10626,6 +10590,8 @@ piefed.wjs018.xyz CNAME .
 *.piefed.wjs018.xyz CNAME .
 piefed.world CNAME .
 *.piefed.world CNAME .
+piefed.zeromedia.vip CNAME .
+*.piefed.zeromedia.vip CNAME .
 piefed.zip CNAME .
 *.piefed.zip CNAME .
 piefeed.com CNAME .
@@ -10882,6 +10848,8 @@ pixelfed.debian.social CNAME .
 *.pixelfed.debian.social CNAME .
 pixelfed.dk CNAME .
 *.pixelfed.dk CNAME .
+pixelfed.dodges.it CNAME .
+*.pixelfed.dodges.it CNAME .
 pixelfed.es CNAME .
 *.pixelfed.es CNAME .
 pixelfed.eskimo.com CNAME .
@@ -10910,8 +10878,6 @@ pixelfed.heavyrubberslave.com CNAME .
 *.pixelfed.heavyrubberslave.com CNAME .
 pixelfed.helvetet.eu CNAME .
 *.pixelfed.helvetet.eu CNAME .
-pixelfed.homelab.officebot.io CNAME .
-*.pixelfed.homelab.officebot.io CNAME .
 pixelfed.ie CNAME .
 *.pixelfed.ie CNAME .
 pixelfed.jmsquared.net CNAME .
@@ -10932,8 +10898,6 @@ pixelfed.lt CNAME .
 *.pixelfed.lt CNAME .
 pixelfed.mayer.rocks CNAME .
 *.pixelfed.mayer.rocks CNAME .
-pixelfed.mesnumeriques.fr CNAME .
-*.pixelfed.mesnumeriques.fr CNAME .
 pixelfed.moe CNAME .
 *.pixelfed.moe CNAME .
 pixelfed.mrak.at CNAME .
@@ -11002,8 +10966,6 @@ pixelfed.wmcan.net CNAME .
 *.pixelfed.wmcan.net CNAME .
 pixelfed.zipmartini.photography CNAME .
 *.pixelfed.zipmartini.photography CNAME .
-pixelfed.zwoelfdreifuenfundvierzig.net CNAME .
-*.pixelfed.zwoelfdreifuenfundvierzig.net CNAME .
 pixelfedsweden.se CNAME .
 *.pixelfedsweden.se CNAME .
 pixelfedup.social CNAME .
@@ -11026,6 +10988,8 @@ pixels.enmarge.art CNAME .
 *.pixels.enmarge.art CNAME .
 pixels.gsi.li CNAME .
 *.pixels.gsi.li CNAME .
+pixels.notfeeling.social CNAME .
+*.pixels.notfeeling.social CNAME .
 pixels.thoresson.social CNAME .
 *.pixels.thoresson.social CNAME .
 pixelshot.it CNAME .
@@ -11126,8 +11090,6 @@ plushie.town CNAME .
 *.plushie.town CNAME .
 plushies.social CNAME .
 *.plushies.social CNAME .
-plustodon.net CNAME .
-*.plustodon.net CNAME .
 plwrtp.moonquake.name CNAME .
 *.plwrtp.moonquake.name CNAME .
 pmth.us CNAME .
@@ -11164,6 +11126,8 @@ pokemon.men CNAME .
 *.pokemon.men CNAME .
 pokeski.fd-sns.com CNAME .
 *.pokeski.fd-sns.com CNAME .
+poky.party CNAME .
+*.poky.party CNAME .
 polaroid.absturztau.be CNAME .
 *.polaroid.absturztau.be CNAME .
 poliversity.it CNAME .
@@ -11216,20 +11180,22 @@ portside.social CNAME .
 *.portside.social CNAME .
 posskey.com CNAME .
 *.posskey.com CNAME .
+posson.me CNAME .
+*.posson.me CNAME .
 possum.city CNAME .
 *.possum.city CNAME .
 post.ebin.club CNAME .
 *.post.ebin.club CNAME .
 post.naskya.net CNAME .
 *.post.naskya.net CNAME .
-post.sup39.dev CNAME .
-*.post.sup39.dev CNAME .
 post.syobon.net CNAME .
 *.post.syobon.net CNAME .
 post.yourein.net CNAME .
 *.post.yourein.net CNAME .
 postb.org CNAME .
 *.postb.org CNAME .
+posthat.ca CNAME .
+*.posthat.ca CNAME .
 postin.dumbgeon.gay CNAME .
 *.postin.dumbgeon.gay CNAME .
 posting.onl CNAME .
@@ -11348,6 +11314,8 @@ pt.huegelstein.eu CNAME .
 *.pt.huegelstein.eu CNAME .
 pt.ilyamikcoder.com CNAME .
 *.pt.ilyamikcoder.com CNAME .
+pt.rikkalab.net CNAME .
+*.pt.rikkalab.net CNAME .
 pt.thishorsie.rocks CNAME .
 *.pt.thishorsie.rocks CNAME .
 pt01.lehrerfortbildung-bw.de CNAME .
@@ -11448,6 +11416,8 @@ quarium.xyz CNAME .
 *.quarium.xyz CNAME .
 quarteredcircle.net CNAME .
 *.quarteredcircle.net CNAME .
+que.pasa.co CNAME .
+*.que.pasa.co CNAME .
 queef.social CNAME .
 *.queef.social CNAME .
 queer.blahaj.solutions CNAME .
@@ -11462,14 +11432,14 @@ quietplace.xyz CNAME .
 *.quietplace.xyz CNAME .
 quietzero.net CNAME .
 *.quietzero.net CNAME .
+quip.club CNAME .
+*.quip.club CNAME .
 quite.exposed CNAME .
 *.quite.exposed CNAME .
 quixote.p4g.club CNAME .
 *.quixote.p4g.club CNAME .
 qun.ee CNAME .
 *.qun.ee CNAME .
-qunagi.qunagi.net CNAME .
-*.qunagi.qunagi.net CNAME .
 quokk.au CNAME .
 *.quokk.au CNAME .
 quokka.city CNAME .
@@ -11484,6 +11454,8 @@ r.nf CNAME .
 *.r.nf CNAME .
 r.town CNAME .
 *.r.town CNAME .
+r0.social CNAME .
+*.r0.social CNAME .
 r1b.it CNAME .
 *.r1b.it CNAME .
 r3dnvmbr.xyz CNAME .
@@ -11598,8 +11570,6 @@ reddthat.com CNAME .
 *.reddthat.com CNAME .
 redkix.com CNAME .
 *.redkix.com CNAME .
-rednomono.lat CNAME .
-*.rednomono.lat CNAME .
 redpanda.pics CNAME .
 *.redpanda.pics CNAME .
 redrosewriter.com CNAME .
@@ -11698,6 +11668,8 @@ rigor-mortis.nmrc.org CNAME .
 *.rigor-mortis.nmrc.org CNAME .
 riin.fr CNAME .
 *.riin.fr CNAME .
+rimworld.gallery CNAME .
+*.rimworld.gallery CNAME .
 riskeratspizza.com CNAME .
 *.riskeratspizza.com CNAME .
 risonchu.social CNAME .
@@ -11782,8 +11754,6 @@ rumraisin.cc CNAME .
 *.rumraisin.cc CNAME .
 runakuwomte.wliageo.dev CNAME .
 *.runakuwomte.wliageo.dev CNAME .
-runetx.ru CNAME .
-*.runetx.ru CNAME .
 runtube.re CNAME .
 *.runtube.re CNAME .
 runv.club CNAME .
@@ -11906,8 +11876,6 @@ scalie.zone CNAME .
 *.scalie.zone CNAME .
 scamper.community CNAME .
 *.scamper.community CNAME .
-scaringtheho.es CNAME .
-*.scaringtheho.es CNAME .
 scatto.social CNAME .
 *.scatto.social CNAME .
 schach.social CNAME .
@@ -11916,8 +11884,6 @@ schleuss.online CNAME .
 *.schleuss.online CNAME .
 schmaker.eu CNAME .
 *.schmaker.eu CNAME .
-schnauzer.social CNAME .
-*.schnauzer.social CNAME .
 schnee.fd-sns.com CNAME .
 *.schnee.fd-sns.com CNAME .
 schoffelen.net CNAME .
@@ -11972,8 +11938,6 @@ sdf.land CNAME .
 *.sdf.land CNAME .
 seacow.social CNAME .
 *.seacow.social CNAME .
-seafoam.space CNAME .
-*.seafoam.space CNAME .
 seaofog.com CNAME .
 *.seaofog.com CNAME .
 seaswallow.me CNAME .
@@ -11982,6 +11946,8 @@ seattle.pink CNAME .
 *.seattle.pink CNAME .
 sechtor.social CNAME .
 *.sechtor.social CNAME .
+secrets.brussels CNAME .
+*.secrets.brussels CNAME .
 securitycafe.ca CNAME .
 *.securitycafe.ca CNAME .
 seediqbale.xyz CNAME .
@@ -11990,8 +11956,6 @@ seeedstudio.social CNAME .
 *.seeedstudio.social CNAME .
 segeln.social CNAME .
 *.segeln.social CNAME .
-seglerinfo.social CNAME .
-*.seglerinfo.social CNAME .
 seiro-residence.com CNAME .
 *.seiro-residence.com CNAME .
 seka.pona.la CNAME .
@@ -12068,8 +12032,6 @@ shared.graphics CNAME .
 *.shared.graphics CNAME .
 sharedblog.it CNAME .
 *.sharedblog.it CNAME .
-sharekola.ng CNAME .
-*.sharekola.ng CNAME .
 shark.community CNAME .
 *.shark.community CNAME .
 shark.protogen.nexus CNAME .
@@ -12122,8 +12084,6 @@ shitposter.world CNAME .
 *.shitposter.world CNAME .
 shitter.thepixora.com CNAME .
 *.shitter.thepixora.com CNAME .
-shiyi.lu.eu.org CNAME .
-*.shiyi.lu.eu.org CNAME .
 shizuku.hawawa.io CNAME .
 *.shizuku.hawawa.io CNAME .
 shkey.cakestwix.com CNAME .
@@ -12142,8 +12102,8 @@ shortens.net CNAME .
 *.shortens.net CNAME .
 shouldagoneoffroad.com CNAME .
 *.shouldagoneoffroad.com CNAME .
-shout.3xd.eu CNAME .
-*.shout.3xd.eu CNAME .
+showcase.meows.lol CNAME .
+*.showcase.meows.lol CNAME .
 shredderfood.com CNAME .
 *.shredderfood.com CNAME .
 shredderfood.net CNAME .
@@ -12182,14 +12142,10 @@ signers.online CNAME .
 *.signers.online CNAME .
 signs.codes CNAME .
 *.signs.codes CNAME .
-silence.horse CNAME .
-*.silence.horse CNAME .
 silicon.moe CNAME .
 *.silicon.moe CNAME .
 siluma.blue CNAME .
 *.siluma.blue CNAME .
-silverbay.space CNAME .
-*.silverbay.space CNAME .
 silversword.online CNAME .
 *.silversword.online CNAME .
 simauzebra.xsns.jp CNAME .
@@ -12276,8 +12232,6 @@ slutty.city CNAME .
 *.slutty.city CNAME .
 smallweb.space CNAME .
 *.smallweb.space CNAME .
-smam.hopto.org CNAME .
-*.smam.hopto.org CNAME .
 smartcity.social CNAME .
 *.smartcity.social CNAME .
 smarteditor.io CNAME .
@@ -12322,6 +12276,8 @@ snapp.social CNAME .
 *.snapp.social CNAME .
 sneakerwave.net CNAME .
 *.sneakerwave.net CNAME .
+sneed.social CNAME .
+*.sneed.social CNAME .
 snf-19213.ok-kno.grnetcloud.net CNAME .
 *.snf-19213.ok-kno.grnetcloud.net CNAME .
 snipe.pics CNAME .
@@ -12364,12 +12320,8 @@ soc.bosio.info CNAME .
 *.soc.bosio.info CNAME .
 soc.bosionet.it CNAME .
 *.soc.bosionet.it CNAME .
-soc.citizen4.eu CNAME .
-*.soc.citizen4.eu CNAME .
 soc.eli173.com CNAME .
 *.soc.eli173.com CNAME .
-soc.jra.sh CNAME .
-*.soc.jra.sh CNAME .
 soc.kvet.ch CNAME .
 *.soc.kvet.ch CNAME .
 soc.saiyajin.space CNAME .
@@ -12402,6 +12354,8 @@ social.3dots.lv CNAME .
 *.social.3dots.lv CNAME .
 social.4score7pongs.com CNAME .
 *.social.4score7pongs.com CNAME .
+social.520212.xyz CNAME .
+*.social.520212.xyz CNAME .
 social.5th.ro CNAME .
 *.social.5th.ro CNAME .
 social.aa.net.uk CNAME .
@@ -12498,10 +12452,6 @@ social.bitwig.community CNAME .
 *.social.bitwig.community CNAME .
 social.bkd.lol CNAME .
 *.social.bkd.lol CNAME .
-social.blahaj.engineering CNAME .
-*.social.blahaj.engineering CNAME .
-social.blazma.st CNAME .
-*.social.blazma.st CNAME .
 social.blind.software CNAME .
 *.social.blind.software CNAME .
 social.blogpreston.co.uk CNAME .
@@ -12516,8 +12466,6 @@ social.bopinions.de CNAME .
 *.social.bopinions.de CNAME .
 social.boro.social CNAME .
 *.social.boro.social CNAME .
-social.bosunpkm.com CNAME .
-*.social.bosunpkm.com CNAME .
 social.breizhcamp.org CNAME .
 *.social.breizhcamp.org CNAME .
 social.brianenigma.com CNAME .
@@ -12528,6 +12476,8 @@ social.butnot.today CNAME .
 *.social.butnot.today CNAME .
 social.c-moser.at CNAME .
 *.social.c-moser.at CNAME .
+social.c0d3.observer CNAME .
+*.social.c0d3.observer CNAME .
 social.c3l.lu CNAME .
 *.social.c3l.lu CNAME .
 social.caa-ins.org CNAME .
@@ -12560,8 +12510,6 @@ social.cisnt.de CNAME .
 *.social.cisnt.de CNAME .
 social.citad.org.ng CNAME .
 *.social.citad.org.ng CNAME .
-social.cizmar.net CNAME .
-*.social.cizmar.net CNAME .
 social.cleverlibre.org CNAME .
 *.social.cleverlibre.org CNAME .
 social.cms.garden CNAME .
@@ -12606,6 +12554,8 @@ social.cute.engineering CNAME .
 *.social.cute.engineering CNAME .
 social.cwts.nl CNAME .
 *.social.cwts.nl CNAME .
+social.cybre.town CNAME .
+*.social.cybre.town CNAME .
 social.dairydemon.net CNAME .
 *.social.dairydemon.net CNAME .
 social.dalostdog.com CNAME .
@@ -12650,6 +12600,8 @@ social.diehumanisten.de CNAME .
 *.social.diehumanisten.de CNAME .
 social.diva.exchange CNAME .
 *.social.diva.exchange CNAME .
+social.dog-s.global CNAME .
+*.social.dog-s.global CNAME .
 social.doma.dev CNAME .
 *.social.doma.dev CNAME .
 social.doomtrain.org CNAME .
@@ -12708,8 +12660,6 @@ social.europlus.zone CNAME .
 *.social.europlus.zone CNAME .
 social.evl.im CNAME .
 *.social.evl.im CNAME .
-social.exs.gay CNAME .
-*.social.exs.gay CNAME .
 social.external.vdbservices.dev CNAME .
 *.social.external.vdbservices.dev CNAME .
 social.fa-fo.de CNAME .
@@ -12720,8 +12670,8 @@ social.fairphone.community CNAME .
 *.social.fairphone.community CNAME .
 social.fantasyhockeysim.com CNAME .
 *.social.fantasyhockeysim.com CNAME .
-social.fantorovevo.com CNAME .
-*.social.fantorovevo.com CNAME .
+social.fau.org CNAME .
+*.social.fau.org CNAME .
 social.fbievan.live CNAME .
 *.social.fbievan.live CNAME .
 social.fcourtois.net CNAME .
@@ -12796,8 +12746,6 @@ social.gerotintin.com CNAME .
 *.social.gerotintin.com CNAME .
 social.ggbox.fr CNAME .
 *.social.ggbox.fr CNAME .
-social.gigglez.net CNAME .
-*.social.gigglez.net CNAME .
 social.gitea.io CNAME .
 *.social.gitea.io CNAME .
 social.gl-como.it CNAME .
@@ -12838,6 +12786,8 @@ social.hardlimit.com CNAME .
 *.social.hardlimit.com CNAME .
 social.hastily.cc CNAME .
 *.social.hastily.cc CNAME .
+social.heihei.ch CNAME .
+*.social.heihei.ch CNAME .
 social.heise.de CNAME .
 *.social.heise.de CNAME .
 social.helios42.de CNAME .
@@ -12938,8 +12888,6 @@ social.laaw.nrw CNAME .
 *.social.laaw.nrw CNAME .
 social.laia.ar CNAME .
 *.social.laia.ar CNAME .
-social.landshut.org CNAME .
-*.social.landshut.org CNAME .
 social.lansky.name CNAME .
 *.social.lansky.name CNAME .
 social.learntosolveit.com CNAME .
@@ -13034,8 +12982,6 @@ social.mobile-adenum.fr CNAME .
 *.social.mobile-adenum.fr CNAME .
 social.mochi.academy CNAME .
 *.social.mochi.academy CNAME .
-social.modest.com CNAME .
-*.social.modest.com CNAME .
 social.moment.at CNAME .
 *.social.moment.at CNAME .
 social.mootech.eu CNAME .
@@ -13056,8 +13002,6 @@ social.musing.studio CNAME .
 *.social.musing.studio CNAME .
 social.mygem88.com CNAME .
 *.social.mygem88.com CNAME .
-social.mykolayiv.dcomm.net.ua CNAME .
-*.social.mykolayiv.dcomm.net.ua CNAME .
 social.naguski.pl CNAME .
 *.social.naguski.pl CNAME .
 social.nah.re CNAME .
@@ -13080,6 +13024,8 @@ social.nerdnet.ovh CNAME .
 *.social.nerdnet.ovh CNAME .
 social.nerdzoom.media CNAME .
 *.social.nerdzoom.media CNAME .
+social.netdynamics.eu CNAME .
+*.social.netdynamics.eu CNAME .
 social.netlandish.com CNAME .
 *.social.netlandish.com CNAME .
 social.ngi.eu CNAME .
@@ -13090,6 +13036,8 @@ social.nihil.gay CNAME .
 *.social.nihil.gay CNAME .
 social.ninefives.technology CNAME .
 *.social.ninefives.technology CNAME .
+social.niyawe.de CNAME .
+*.social.niyawe.de CNAME .
 social.nobrainer.zone CNAME .
 *.social.nobrainer.zone CNAME .
 social.noleron.com CNAME .
@@ -13170,22 +13118,16 @@ social.pneumasolutions.com CNAME .
 *.social.pneumasolutions.com CNAME .
 social.podsnack.se CNAME .
 *.social.podsnack.se CNAME .
-social.poketube.fun CNAME .
-*.social.poketube.fun CNAME .
 social.politicaconciencia.org CNAME .
 *.social.politicaconciencia.org CNAME .
 social.postomo.de CNAME .
 *.social.postomo.de CNAME .
-social.pozrisi.sk CNAME .
-*.social.pozrisi.sk CNAME .
 social.praxis.nyc CNAME .
 *.social.praxis.nyc CNAME .
 social.prepedia.org CNAME .
 *.social.prepedia.org CNAME .
 social.progressnownm.org CNAME .
 *.social.progressnownm.org CNAME .
-social.protopia.community CNAME .
-*.social.protopia.community CNAME .
 social.pseudo-whiskey.bar CNAME .
 *.social.pseudo-whiskey.bar CNAME .
 social.publicspaces.net CNAME .
@@ -13200,6 +13142,8 @@ social.python-gsoc.org CNAME .
 *.social.python-gsoc.org CNAME .
 social.python.it CNAME .
 *.social.python.it CNAME .
+social.quackmail.com.au CNAME .
+*.social.quackmail.com.au CNAME .
 social.qunn.eu CNAME .
 *.social.qunn.eu CNAME .
 social.radiofg.com CNAME .
@@ -13240,10 +13184,6 @@ social.roadfm.fr CNAME .
 *.social.roadfm.fr CNAME .
 social.rooty.fr CNAME .
 *.social.rooty.fr CNAME .
-social.row-social.de CNAME .
-*.social.row-social.de CNAME .
-social.ruytaro.net CNAME .
-*.social.ruytaro.net CNAME .
 social.saarland CNAME .
 *.social.saarland CNAME .
 social.sachsen-anhalt.de CNAME .
@@ -13274,8 +13214,6 @@ social.security.plumbing CNAME .
 *.social.security.plumbing CNAME .
 social.securitytheater.net CNAME .
 *.social.securitytheater.net CNAME .
-social.sengeis.priv.at CNAME .
-*.social.sengeis.priv.at CNAME .
 social.sfbi.fr CNAME .
 *.social.sfbi.fr CNAME .
 social.sgf.dev CNAME .
@@ -13292,8 +13230,6 @@ social.skewed.de CNAME .
 *.social.skewed.de CNAME .
 social.skyshaper.org CNAME .
 *.social.skyshaper.org CNAME .
-social.slat.org CNAME .
-*.social.slat.org CNAME .
 social.smekal.at CNAME .
 *.social.smekal.at CNAME .
 social.sndevs.com CNAME .
@@ -13320,6 +13256,8 @@ social.stage.anoxinon.de CNAME .
 *.social.stage.anoxinon.de CNAME .
 social.starshipjennings.com CNAME .
 *.social.starshipjennings.com CNAME .
+social.stephenson.cc CNAME .
+*.social.stephenson.cc CNAME .
 social.streetcollective-leipzig.de CNAME .
 *.social.streetcollective-leipzig.de CNAME .
 social.student.uibk.ac.at CNAME .
@@ -13376,8 +13314,6 @@ social.thirdculture.diy CNAME .
 *.social.thirdculture.diy CNAME .
 social.thirdculture.top CNAME .
 *.social.thirdculture.top CNAME .
-social.threefoldeight.com CNAME .
-*.social.threefoldeight.com CNAME .
 social.timespiral.co.jp CNAME .
 *.social.timespiral.co.jp CNAME .
 social.tinygo.org CNAME .
@@ -13496,6 +13432,8 @@ social.yoniflix.homes CNAME .
 *.social.yoniflix.homes CNAME .
 social.yoyodyne-it.eu CNAME .
 *.social.yoyodyne-it.eu CNAME .
+social.yu-ling.online CNAME .
+*.social.yu-ling.online CNAME .
 social.zclan.net CNAME .
 *.social.zclan.net CNAME .
 social.zdx.fr CNAME .
@@ -13616,6 +13554,8 @@ spacerslike.us CNAME .
 *.spacerslike.us CNAME .
 spacetraveler.work CNAME .
 *.spacetraveler.work CNAME .
+spaceup.city CNAME .
+*.spaceup.city CNAME .
 spacey.space CNAME .
 *.spacey.space CNAME .
 spanklit.com CNAME .
@@ -13630,10 +13570,10 @@ spd.social CNAME .
 *.spd.social CNAME .
 speacqua.com CNAME .
 *.speacqua.com CNAME .
+speacqua.link CNAME .
+*.speacqua.link CNAME .
 spectra.video CNAME .
 *.spectra.video CNAME .
-spezi.social CNAME .
-*.spezi.social CNAME .
 spgrn.com CNAME .
 *.spgrn.com CNAME .
 sphere.fx4.net CNAME .
@@ -13858,6 +13798,8 @@ sv1.in-deep.blue CNAME .
 *.sv1.in-deep.blue CNAME .
 sw-development-is.social CNAME .
 *.sw-development-is.social CNAME .
+swannrack.tv CNAME .
+*.swannrack.tv CNAME .
 swecyb.com CNAME .
 *.swecyb.com CNAME .
 swg-empire.de CNAME .
@@ -13938,6 +13880,8 @@ tale.violaine.xyz CNAME .
 *.tale.violaine.xyz CNAME .
 talk.balfolk.social CNAME .
 *.talk.balfolk.social CNAME .
+talk.bookstoborrow.com CNAME .
+*.talk.bookstoborrow.com CNAME .
 talk.cocoahippo.net CNAME .
 *.talk.cocoahippo.net CNAME .
 talk.digerty.com CNAME .
@@ -13988,8 +13932,6 @@ tastingtraffic.net CNAME .
 *.tastingtraffic.net CNAME .
 tasukaranight.net CNAME .
 *.tasukaranight.net CNAME .
-tatu.boo CNAME .
-*.tatu.boo CNAME .
 taur.zone CNAME .
 *.taur.zone CNAME .
 taverne.social CNAME .
@@ -14100,8 +14042,6 @@ tester.social CNAME .
 *.tester.social CNAME .
 texasobserver.social CNAME .
 *.texasobserver.social CNAME .
-text.tchncs.de CNAME .
-*.text.tchncs.de CNAME .
 textes.pistache.land CNAME .
 *.textes.pistache.land CNAME .
 tfbnw.net CNAME .
@@ -14296,8 +14236,6 @@ tkz.one CNAME .
 *.tkz.one CNAME .
 tldr.nettime.org CNAME .
 *.tldr.nettime.org CNAME .
-tldr.virctuary.com CNAME .
-*.tldr.virctuary.com CNAME .
 tmss2291-1.hostdon.ne.jp CNAME .
 *.tmss2291-1.hostdon.ne.jp CNAME .
 tnku.co CNAME .
@@ -14358,8 +14296,6 @@ toot.chattanooga.digital CNAME .
 *.toot.chattanooga.digital CNAME .
 toot.community CNAME .
 *.toot.community CNAME .
-toot.coupou.fr CNAME .
-*.toot.coupou.fr CNAME .
 toot.diglet.ca CNAME .
 *.toot.diglet.ca CNAME .
 toot.dusepo.co.uk CNAME .
@@ -14368,8 +14304,6 @@ toot.earth CNAME .
 *.toot.earth CNAME .
 toot.ecclesias.net CNAME .
 *.toot.ecclesias.net CNAME .
-toot.ewsandor.com CNAME .
-*.toot.ewsandor.com CNAME .
 toot.fedilab.app CNAME .
 *.toot.fedilab.app CNAME .
 toot.finfur.net CNAME .
@@ -14406,8 +14340,6 @@ toot.kif.rocks CNAME .
 *.toot.kif.rocks CNAME .
 toot.kiwi CNAME .
 *.toot.kiwi CNAME .
-toot.kotocoop.org CNAME .
-*.toot.kotocoop.org CNAME .
 toot.kuba-orlik.name CNAME .
 *.toot.kuba-orlik.name CNAME .
 toot.lat CNAME .
@@ -14522,8 +14454,6 @@ torment.nexus CNAME .
 *.torment.nexus CNAME .
 torsi.ca CNAME .
 *.torsi.ca CNAME .
-touginkyou.com CNAME .
-*.touginkyou.com CNAME .
 town.voyager.blue CNAME .
 *.town.voyager.blue CNAME .
 trailers.ddigest.com CNAME .
@@ -14566,8 +14496,6 @@ triggeron.net CNAME .
 *.triggeron.net CNAME .
 trilobite.space CNAME .
 *.trilobite.space CNAME .
-tristagram.pictures CNAME .
-*.tristagram.pictures CNAME .
 trivia.to CNAME .
 *.trivia.to CNAME .
 trobada.social CNAME .
@@ -14648,8 +14576,6 @@ tube-numerique-educatif.apps.education.fr CNAME .
 *.tube-numerique-educatif.apps.education.fr CNAME .
 tube-sciences-technologies.apps.education.fr CNAME .
 *.tube-sciences-technologies.apps.education.fr CNAME .
-tube.3xd.eu CNAME .
-*.tube.3xd.eu CNAME .
 tube.anjara.eu CNAME .
 *.tube.anjara.eu CNAME .
 tube.aquilenet.fr CNAME .
@@ -14676,8 +14602,6 @@ tube.communia.org CNAME .
 *.tube.communia.org CNAME .
 tube.contactsplus.live CNAME .
 *.tube.contactsplus.live CNAME .
-tube.cosmicflow.space CNAME .
-*.tube.cosmicflow.space CNAME .
 tube.crapaud-fou.org CNAME .
 *.tube.crapaud-fou.org CNAME .
 tube.cyano.at CNAME .
@@ -14700,14 +14624,14 @@ tube.extinctionrebellion.fr CNAME .
 *.tube.extinctionrebellion.fr CNAME .
 tube.fdn.fr CNAME .
 *.tube.fdn.fr CNAME .
+tube.fede.re CNAME .
+*.tube.fede.re CNAME .
 tube.fediverse.at CNAME .
 *.tube.fediverse.at CNAME .
 tube.fediverse.games CNAME .
 *.tube.fediverse.games CNAME .
 tube.felinn.org CNAME .
 *.tube.felinn.org CNAME .
-tube.flokinet.is CNAME .
-*.tube.flokinet.is CNAME .
 tube.foi.hr CNAME .
 *.tube.foi.hr CNAME .
 tube.foxarmy.org CNAME .
@@ -14732,6 +14656,8 @@ tube.grin.hu CNAME .
 *.tube.grin.hu CNAME .
 tube.helpsolve.org CNAME .
 *.tube.helpsolve.org CNAME .
+tube.hoga.fr CNAME .
+*.tube.hoga.fr CNAME .
 tube.inlinestyle.it CNAME .
 *.tube.inlinestyle.it CNAME .
 tube.interhacker.space CNAME .
@@ -14774,8 +14700,6 @@ tube.nogafa.org CNAME .
 *.tube.nogafa.org CNAME .
 tube.numerique.gouv.fr CNAME .
 *.tube.numerique.gouv.fr CNAME .
-tube.oisux.org CNAME .
-*.tube.oisux.org CNAME .
 tube.opentech-auc.org CNAME .
 *.tube.opentech-auc.org CNAME .
 tube.org.il CNAME .
@@ -14786,16 +14710,12 @@ tube.penzberg.me CNAME .
 *.tube.penzberg.me CNAME .
 tube.picasoft.net CNAME .
 *.tube.picasoft.net CNAME .
-tube.portes-imaginaire.org CNAME .
-*.tube.portes-imaginaire.org CNAME .
 tube.pustule.org CNAME .
 *.tube.pustule.org CNAME .
 tube.raccoon.quest CNAME .
 *.tube.raccoon.quest CNAME .
 tube.rbg-l.de CNAME .
 *.tube.rbg-l.de CNAME .
-tube.rdan.net CNAME .
-*.tube.rdan.net CNAME .
 tube.rebellion.global CNAME .
 *.tube.rebellion.global CNAME .
 tube.reseau-canope.fr CNAME .
@@ -14818,8 +14738,6 @@ tube.shela.nu CNAME .
 *.tube.shela.nu CNAME .
 tube.sp-codes.de CNAME .
 *.tube.sp-codes.de CNAME .
-tube.statyvka.org.ua CNAME .
-*.tube.statyvka.org.ua CNAME .
 tube.swee.codes CNAME .
 *.tube.swee.codes CNAME .
 tube.systerserver.net CNAME .
@@ -14900,8 +14818,6 @@ tux.social CNAME .
 *.tux.social CNAME .
 tv.404again.com CNAME .
 *.tv.404again.com CNAME .
-tv.atmx.ca CNAME .
-*.tv.atmx.ca CNAME .
 tv.cuates.net CNAME .
 *.tv.cuates.net CNAME .
 tv.dyne.org CNAME .
@@ -14912,8 +14828,6 @@ tv.gaya.vision CNAME .
 *.tv.gaya.vision CNAME .
 tv.gravitons.org CNAME .
 *.tv.gravitons.org CNAME .
-tv.hs3.pl CNAME .
-*.tv.hs3.pl CNAME .
 tv.lumbung.space CNAME .
 *.tv.lumbung.space CNAME .
 tv.nizika.tv CNAME .
@@ -14922,14 +14836,14 @@ tv.pirati.cz CNAME .
 *.tv.pirati.cz CNAME .
 tv.ruesche.de CNAME .
 *.tv.ruesche.de CNAME .
-tv.s.hs3.pl CNAME .
-*.tv.s.hs3.pl CNAME .
 tv.terrapreta.org.br CNAME .
 *.tv.terrapreta.org.br CNAME .
 tv.undersco.re CNAME .
 *.tv.undersco.re CNAME .
 tv.ursal.nl CNAME .
 *.tv.ursal.nl CNAME .
+tv.volktech.online CNAME .
+*.tv.volktech.online CNAME .
 tvculturaviva.org.br CNAME .
 *.tvculturaviva.org.br CNAME .
 tvitero.com CNAME .
@@ -14950,8 +14864,6 @@ twimg.com CNAME .
 *.twimg.com CNAME .
 twincities.online CNAME .
 *.twincities.online CNAME .
-twinkle.lol CNAME .
-*.twinkle.lol CNAME .
 twipped.social CNAME .
 *.twipped.social CNAME .
 twit.social CNAME .
@@ -15102,6 +15014,10 @@ universeodon.com CNAME .
 *.universeodon.com CNAME .
 universites.social CNAME .
 *.universites.social CNAME .
+unknownportal.com CNAME .
+*.unknownportal.com CNAME .
+unnerv.jp CNAME .
+*.unnerv.jp CNAME .
 unreachable.cloud CNAME .
 *.unreachable.cloud CNAME .
 unredacted.social CNAME .
@@ -15112,8 +15028,6 @@ unstable.systems CNAME .
 *.unstable.systems CNAME .
 unstraight.club CNAME .
 *.unstraight.club CNAME .
-unsuspicious.website CNAME .
-*.unsuspicious.website CNAME .
 unteraffen.de CNAME .
 *.unteraffen.de CNAME .
 untrusted.website CNAME .
@@ -15152,8 +15066,6 @@ utaskey.net CNAME .
 *.utaskey.net CNAME .
 utopia.cool CNAME .
 *.utopia.cool CNAME .
-utopia.pm CNAME .
-*.utopia.pm CNAME .
 utsukta.org CNAME .
 *.utsukta.org CNAME .
 uttaeruyo.com CNAME .
@@ -15166,8 +15078,6 @@ uwyn.net CNAME .
 *.uwyn.net CNAME .
 v.basspistol.org CNAME .
 *.v.basspistol.org CNAME .
-v1.pt CNAME .
-*.v1.pt CNAME .
 v2.nyoki.club CNAME .
 *.v2.nyoki.club CNAME .
 v4.tamx.top CNAME .
@@ -15176,8 +15086,6 @@ vacatureforum.nl CNAME .
 *.vacatureforum.nl CNAME .
 vael.town CNAME .
 *.vael.town CNAME .
-valenciapa.ws CNAME .
-*.valenciapa.ws CNAME .
 valkyriecoms.com CNAME .
 *.valkyriecoms.com CNAME .
 vandrare.page CNAME .
@@ -15256,18 +15164,20 @@ video.adullact.org CNAME .
 *.video.adullact.org CNAME .
 video.anartist.org CNAME .
 *.video.anartist.org CNAME .
+video.antopie.org CNAME .
+*.video.antopie.org CNAME .
 video.asonix.dog CNAME .
 *.video.asonix.dog CNAME .
 video.audiovisuel-participatif.org CNAME .
 *.video.audiovisuel-participatif.org CNAME .
-video.barcelo.ynh.fr CNAME .
-*.video.barcelo.ynh.fr CNAME .
 video.bilecik.edu.tr CNAME .
 *.video.bilecik.edu.tr CNAME .
 video.blender.org CNAME .
 *.video.blender.org CNAME .
 video.canadiancivil.com CNAME .
 *.video.canadiancivil.com CNAME .
+video.cartoon-aa.xyz CNAME .
+*.video.cartoon-aa.xyz CNAME .
 video.cat-jump.xyz CNAME .
 *.video.cat-jump.xyz CNAME .
 video.cats-home.net CNAME .
@@ -15312,12 +15222,8 @@ video.fosshq.org CNAME .
 *.video.fosshq.org CNAME .
 video.fuss.bz.it CNAME .
 *.video.fuss.bz.it CNAME .
-video.genky.duckdns.org CNAME .
-*.video.genky.duckdns.org CNAME .
 video.ggalenko.ru CNAME .
 *.video.ggalenko.ru CNAME .
-video.greenmycity.eu CNAME .
-*.video.greenmycity.eu CNAME .
 video.gresille.org CNAME .
 *.video.gresille.org CNAME .
 video.hacklab.fi CNAME .
@@ -15342,6 +15248,8 @@ video.ipng.ch CNAME .
 *.video.ipng.ch CNAME .
 video.k2pk.com CNAME .
 *.video.k2pk.com CNAME .
+video.kinkyboyspodcast.com CNAME .
+*.video.kinkyboyspodcast.com CNAME .
 video.lern.link CNAME .
 *.video.lern.link CNAME .
 video.liberta.vip CNAME .
@@ -15380,8 +15288,6 @@ video.nyc CNAME .
 *.video.nyc CNAME .
 video.ocs.nu CNAME .
 *.video.ocs.nu CNAME .
-video.octofriends.garden CNAME .
-*.video.octofriends.garden CNAME .
 video.olos311.org CNAME .
 *.video.olos311.org CNAME .
 video.omniatv.com CNAME .
@@ -15390,6 +15296,8 @@ video.openriver.net CNAME .
 *.video.openriver.net CNAME .
 video.osgeo.org CNAME .
 *.video.osgeo.org CNAME .
+video.otiswhitaker.com CNAME .
+*.video.otiswhitaker.com CNAME .
 video.passageenseine.fr CNAME .
 *.video.passageenseine.fr CNAME .
 video.patiosocial.es CNAME .
@@ -15420,6 +15328,8 @@ video.root66.net CNAME .
 *.video.root66.net CNAME .
 video.rs-einrich.de CNAME .
 *.video.rs-einrich.de CNAME .
+video.sadmin.io CNAME .
+*.video.sadmin.io CNAME .
 video.sebastien-dupire.info CNAME .
 *.video.sebastien-dupire.info CNAME .
 video.software-fuer-engagierte.de CNAME .
@@ -15500,8 +15410,6 @@ videos.lasuite.coop CNAME .
 *.videos.lasuite.coop CNAME .
 videos.lescommuns.org CNAME .
 *.videos.lescommuns.org CNAME .
-videos.leslionsfloorball.fr CNAME .
-*.videos.leslionsfloorball.fr CNAME .
 videos.librescrum.org CNAME .
 *.videos.librescrum.org CNAME .
 videos.lukesmith.xyz CNAME .
@@ -15540,8 +15448,6 @@ videos.toromedia.com CNAME .
 *.videos.toromedia.com CNAME .
 videos.trom.tf CNAME .
 *.videos.trom.tf CNAME .
-videos.tuist.io CNAME .
-*.videos.tuist.io CNAME .
 videos.ubuntu-paris.org CNAME .
 *.videos.ubuntu-paris.org CNAME .
 videos.yeswiki.net CNAME .
@@ -15710,8 +15616,6 @@ waskuisland.com CNAME .
 *.waskuisland.com CNAME .
 watch.linuxrenaissance.com CNAME .
 *.watch.linuxrenaissance.com CNAME .
-watch.makearmy.io CNAME .
-*.watch.makearmy.io CNAME .
 watch.nuked.social CNAME .
 *.watch.nuked.social CNAME .
 watch.ocaml.org CNAME .
@@ -15774,6 +15678,8 @@ wf.kawa-kun.com CNAME .
 *.wf.kawa-kun.com CNAME .
 wf.lavatech.top CNAME .
 *.wf.lavatech.top CNAME .
+wf.unixcat.net CNAME .
+*.wf.unixcat.net CNAME .
 whatcom.social CNAME .
 *.whatcom.social CNAME .
 wheeli.social CNAME .
@@ -15908,8 +15814,6 @@ wptoots.social CNAME .
 *.wptoots.social CNAME .
 wrily.foad.me.uk CNAME .
 *.wrily.foad.me.uk CNAME .
-write.as CNAME .
-*.write.as CNAME .
 write.bauxite.tech CNAME .
 *.write.bauxite.tech CNAME .
 write.croustifed.net CNAME .
@@ -15930,6 +15834,8 @@ write.midov.pl CNAME .
 *.write.midov.pl CNAME .
 write.n0el.org CNAME .
 *.write.n0el.org CNAME .
+write.naln1.ca CNAME .
+*.write.naln1.ca CNAME .
 write.otter.homes CNAME .
 *.write.otter.homes CNAME .
 write.outer.tf CNAME .
@@ -15944,8 +15850,6 @@ write.trees.st CNAME .
 *.write.trees.st CNAME .
 write.underworld.fr CNAME .
 *.write.underworld.fr CNAME .
-writeas.com CNAME .
-*.writeas.com CNAME .
 writeas.madjo.xyz CNAME .
 *.writeas.madjo.xyz CNAME .
 writefreely.ch CNAME .
@@ -16006,6 +15910,8 @@ wxw.moe CNAME .
 *.wxw.moe CNAME .
 wyrdsweb.net CNAME .
 *.wyrdsweb.net CNAME .
+wyrm.cutepenguin.fans CNAME .
+*.wyrm.cutepenguin.fans CNAME .
 x.com CNAME .
 *.x.com CNAME .
 x.continuity.space CNAME .
@@ -16068,8 +15974,6 @@ xn--les-pluchures-de-claude-ecc.bernigaud.eu CNAME .
 *.xn--les-pluchures-de-claude-ecc.bernigaud.eu CNAME .
 xn--les-saintes-critures-m2b.nyrins-woods.noho.st CNAME .
 *.xn--les-saintes-critures-m2b.nyrins-woods.noho.st CNAME .
-xn--pnibles-bya.xn--transposes-i7a.eu CNAME .
-*.xn--pnibles-bya.xn--transposes-i7a.eu CNAME .
 xn--ratatskr-r4a.de CNAME .
 *.xn--ratatskr-r4a.de CNAME .
 xn--s8w913fdga.chn.moe CNAME .
@@ -16096,6 +16000,10 @@ xxx-stg.azyobuzi.net CNAME .
 *.xxx-stg.azyobuzi.net CNAME .
 xxx.azyobuzi.net CNAME .
 *.xxx.azyobuzi.net CNAME .
+yaba.bayliss.ai CNAME .
+*.yaba.bayliss.ai CNAME .
+yaktube.yakhub.com.tr CNAME .
+*.yaktube.yakhub.com.tr CNAME .
 yakumo.foundation CNAME .
 *.yakumo.foundation CNAME .
 yakyudon.net CNAME .
@@ -16204,6 +16112,8 @@ zhimg.com CNAME .
 *.zhimg.com CNAME .
 zhub.link CNAME .
 *.zhub.link CNAME .
+zia.io CNAME .
+*.zia.io CNAME .
 zijber.nl CNAME .
 *.zijber.nl CNAME .
 zijieapi.com CNAME .
