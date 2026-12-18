@@ -1,6 +1,6 @@
 [
   {
-    "line": 723,
+    "line": 732,
     "rule": "0.0.0.0 drop.example",
     "reason": "Not a portable DNS hostname"
   }
