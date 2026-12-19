@@ -1,6 +1,6 @@
 ; AVRXT Safeguard; GPL-3.0; see NOTICE
 $TTL 60
-@ IN SOA localhost. hostmaster.localhost. ( 1797587196 3600 600 86400 60 )
+@ IN SOA localhost. hostmaster.localhost. ( 1797672102 3600 600 86400 60 )
 @ IN NS localhost.
 ad-growth-in.heytapmobile.com CNAME .
 *.ad-growth-in.heytapmobile.com CNAME .
@@ -100,10 +100,6 @@ appconf-sgp.heytapdl.com CNAME .
 *.appconf-sgp.heytapdl.com CNAME .
 appconf.heytapdownload.com CNAME .
 *.appconf.heytapdownload.com CNAME .
-bdapi-ads-in.heytapmobile.com CNAME .
-*.bdapi-ads-in.heytapmobile.com CNAME .
-bdapi-ads-sg.heytapmobile.com CNAME .
-*.bdapi-ads-sg.heytapmobile.com CNAME .
 br.ekatox.com CNAME .
 *.br.ekatox.com CNAME .
 browser-api-au.heytapmobile.com CNAME .

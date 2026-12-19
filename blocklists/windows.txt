@@ -1,9 +1,8 @@
 ! Title: AVRXT Safeguard Windows & Office
 ! Homepage: https://github.com/aviorxt/safeguard
 ! License: GPL-3.0; MIT notices in licenses/; see NOTICE
-! Modified aggregation of reviewed upstream lists; 400 unique domains
+! Modified aggregation of reviewed upstream lists; 401 unique domains
 ! Expires: 1 day
-||75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net^
 ||a-ring-fallback.msedge.net^
 ||a-ring.msedge.net^
 ||a4.bing.com^
@@ -201,6 +200,7 @@
 ||ism-telemetry.trafficmanager.net^
 ||js.cdn.applicationinsights.io^
 ||js.monitor.azure.com^
+||js.monitor.azure.com.homeonair.net^
 ||js0.cdn.applicationinsights.io^
 ||js0.tst.applicationinsights.io^
 ||js1.cdn.applicationinsights.io^
@@ -221,10 +221,12 @@
 ||measure.microsoft.com^
 ||measure.office.com^
 ||measure.office.com.akamaized.net^
+||measure.office.com.homeonair.net^
 ||measure.office.net^
 ||measure.office.net.edgesuite.net^
 ||measure.office.net.homeonair.net^
 ||measure.office.net.intern.schreinereistumpf.de^
+||measure.office.net.wifi.microdoc.com^
 ||metric.appex-rf.msn.com^
 ||mobileads.msn.com^
 ||mobileleads.msn.com^
@@ -347,7 +349,6 @@
 ||statsfe2.ws.microsoft.com^
 ||stjjp.msn.com^
 ||swiftanalyticsprod.servicebus.windows.net^
-||t-ring-fallback-s2.msedge.net^
 ||t-ring-fallback.msedge.net^
 ||t-ring-fallbacks1.msedge.net^
 ||t-ring-s2.msedge.net^
