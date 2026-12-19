@@ -1,9 +1,7 @@
 ; AVRXT Safeguard; GPL-3.0; see NOTICE
 $TTL 60
-@ IN SOA localhost. hostmaster.localhost. ( 1797587196 3600 600 86400 60 )
+@ IN SOA localhost. hostmaster.localhost. ( 1797672102 3600 600 86400 60 )
 @ IN NS localhost.
-75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net CNAME .
-*.75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net CNAME .
 a-ring-fallback.msedge.net CNAME .
 *.a-ring-fallback.msedge.net CNAME .
 a-ring.msedge.net CNAME .
@@ -398,6 +396,8 @@ js.cdn.applicationinsights.io CNAME .
 *.js.cdn.applicationinsights.io CNAME .
 js.monitor.azure.com CNAME .
 *.js.monitor.azure.com CNAME .
+js.monitor.azure.com.homeonair.net CNAME .
+*.js.monitor.azure.com.homeonair.net CNAME .
 js0.cdn.applicationinsights.io CNAME .
 *.js0.cdn.applicationinsights.io CNAME .
 js0.tst.applicationinsights.io CNAME .
@@ -438,6 +438,8 @@ measure.office.com CNAME .
 *.measure.office.com CNAME .
 measure.office.com.akamaized.net CNAME .
 *.measure.office.com.akamaized.net CNAME .
+measure.office.com.homeonair.net CNAME .
+*.measure.office.com.homeonair.net CNAME .
 measure.office.net CNAME .
 *.measure.office.net CNAME .
 measure.office.net.edgesuite.net CNAME .
@@ -446,6 +448,8 @@ measure.office.net.homeonair.net CNAME .
 *.measure.office.net.homeonair.net CNAME .
 measure.office.net.intern.schreinereistumpf.de CNAME .
 *.measure.office.net.intern.schreinereistumpf.de CNAME .
+measure.office.net.wifi.microdoc.com CNAME .
+*.measure.office.net.wifi.microdoc.com CNAME .
 metric.appex-rf.msn.com CNAME .
 *.metric.appex-rf.msn.com CNAME .
 mobileads.msn.com CNAME .
@@ -690,8 +694,6 @@ stjjp.msn.com CNAME .
 *.stjjp.msn.com CNAME .
 swiftanalyticsprod.servicebus.windows.net CNAME .
 *.swiftanalyticsprod.servicebus.windows.net CNAME .
-t-ring-fallback-s2.msedge.net CNAME .
-*.t-ring-fallback-s2.msedge.net CNAME .
 t-ring-fallback.msedge.net CNAME .
 *.t-ring-fallback.msedge.net CNAME .
 t-ring-fallbacks1.msedge.net CNAME .

@@ -1,6 +1,6 @@
 ; AVRXT Safeguard; GPL-3.0; see NOTICE
 $TTL 60
-@ IN SOA localhost. hostmaster.localhost. ( 1797587196 3600 600 86400 60 )
+@ IN SOA localhost. hostmaster.localhost. ( 1797672102 3600 600 86400 60 )
 @ IN NS localhost.
 acfeedbackws.icloud.com CNAME .
 *.acfeedbackws.icloud.com CNAME .
@@ -78,8 +78,6 @@ iadsdk.apple.com CNAME .
 *.iadsdk.apple.com CNAME .
 iadsdk.apple.com.akadns.net CNAME .
 *.iadsdk.apple.com.akadns.net CNAME .
-iadsdk.apple.com.edgekey.net CNAME .
-*.iadsdk.apple.com.edgekey.net CNAME .
 iadworkbench.apple.com CNAME .
 *.iadworkbench.apple.com CNAME .
 idiagnostics-mdn1.apple.com CNAME .
