@@ -1,6 +1,6 @@
 ; AVRXT Safeguard; GPL-3.0; see NOTICE
 $TTL 60
-@ IN SOA localhost. hostmaster.localhost. ( 1797672102 3600 600 86400 60 )
+@ IN SOA localhost. hostmaster.localhost. ( 1797758996 3600 600 86400 60 )
 @ IN NS localhost.
 11-c3.bigdata.ctc.neo.xiaomi.com CNAME .
 *.11-c3.bigdata.ctc.neo.xiaomi.com CNAME .
@@ -482,6 +482,8 @@ nl.tv.global.mi.com CNAME .
 *.nl.tv.global.mi.com CNAME .
 notice.game.xiaomi.com CNAME .
 *.notice.game.xiaomi.com CNAME .
+nr.mi.com CNAME .
+*.nr.mi.com CNAME .
 o2o.api.xiaomi.com CNAME .
 *.o2o.api.xiaomi.com CNAME .
 openapi.vip.ptqy.gitv.tv CNAME .
